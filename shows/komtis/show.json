@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "1.0",
+  "id": "komtis",
+  "title": "komtis - komu mistis",
+  "shortTitle": "KOMTIS",
+  "role": "main",
+  "status": "active",
+  "promotedOn": "2026-12-25",
+  "language": "id-ID",
+  "genre": "indonesian-horror-anthology",
+  "rebrandReady": true,
+  "publishLayout": {
+    "rootDir": "../../publish",
+    "episodeFolderPattern": "publish/<episode-slug>/",
+    "uploadMode": "manual-hq-master",
+    "requiredFiles": [
+      "<slug>-hq-master.mp4",
+      "<slug>-master-audio.wav",
+      "<slug>-cover.png",
+      "captions.srt",
+      "CAPTIONS_AND_SCHEDULE.txt"
+    ]
+  },
+  "distribution": {
+    "targetChannel": "@ceritakomu",
+    "postingWindowWib": "21:00-22:30",
+    "noHardcodedMainHandleInScene": true,
+    "ceritakomuStatus": "sunset-and-removed-2026-12-25",
+    "scoreWindowsHours": [72, 168]
+  },
+  "specs": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "minEpisodeSec": 120,
+    "maxEpisodeSec": 150,
+    "defaultEpisodeFrames": 2880,
+    "maxEpisodeFrames": 3600,
+    "scaleUpTierSec": "180-210",
+    "loudnessTargetLufs": -14.0,
+    "truePeakMaxDbtp": -1.0,
+    "safeZones": {
+      "content": { "xMin": 160, "xMax": 920, "yMin": 150, "yMax": 1500 },
+      "captions": {
+        "centerX": 540,
+        "xMin": 180,
+        "xMax": 900,
+        "yMin": 1260,
+        "yMax": 1460,
+        "maxCharsPerLine": 28,
+        "maxLines": 2,
+        "narratorStyle": "dark-editorial-amber-hairline",
+        "narratorPosition": "bottom"
+      }
+    }
+  },
+  "style": {
+    "format": "2.5d-3d-world-with-2d-characters",
+    "characterArtFlavor": "komtis-2.5d-silhouette",
+    "fusionReference": "kelir-malam-x-selepas-terang-in-3d-miniature-rooms",
+    "characterRules": {
+      "proportions": "simple-flat-2d-geometric-3.5-to-4-head-zero-realism",
+      "body": "solid-matte-charcoal-black-silhouette-with-subtle-amber-rim",
+      "livingHumanTrademarkFace": {
+        "name": "KOMTIS Pale Silhouette Face",
+        "fillHex": "#E4D5B7",
+        "eyes": "hollow-pitch-black-oval-with-single-warm-amber-pinprick-catchlight",
+        "noseRule": "strictly-nose-free-on-all-expressions",
+        "mouthRule": "minimal-flat-dash-or-blank",
+        "halfShadowFaceUse": "climax-reveal-beats-only"
+      },
+      "entityRule": "faceless-dark-mist-silhouette-with-two-faint-amber-pinpricks-only",
+      "signatureMotionMotif": "lagging-3d-floor-shadow-4-to-8-frames-behind"
+    },
+    "worldStyle": "moody-3d-indonesian-night-diorama-backlit-amber-kelir-glow-circular-light-pools-analog-grain",
+    "lightingStandard": "step-b-horror-fog-dof-bloom-vignette",
+    "coverSystem": {
+      "sideAccentBarPx": 8,
+      "themeColors": {
+        "kosan": "warm-amber",
+        "jalanMalam": "sickly-olive",
+        "pamali": "muted-crimson"
+      },
+      "topSafePill": "KOMTIS · ONE-SHOT",
+      "hookFormat": "two-line-lower-third-ivory-setup-accent-twist-4-to-6-words-per-line"
+    },
+    "styleProofs": [
+      "characters/style-explorations/komtis-topeng-kelir-scene.png",
+      "characters/style-explorations/komtis-topeng-kelir-cast-sheet.png",
+      "characters/style-explorations/komtis-topeng-kelir-cover-mockup.png"
+    ],
+    "enginePrimary": "threejs-remotion"
+  },
+  "pacing": {
+    "storyBeatSec": "12-18",
+    "visualShiftSec": "4-6",
+    "climaxCutSec": "0.5-1.0",
+    "coldHookWindowSec": "0-5",
+    "coldHookEp2PlusWindowSec": "0-2",
+    "coldHookEp2PlusRule": "open-cold-within-first-2s-on-punchy-action-visual-reaction-or-conflict-line-no-gentle-setup-or-slow-narrator-intro",
+    "midVideoOpenLoopWindowSec": "40-55",
+    "noDeadAirFirstSec": 30,
+    "climaxSilenceDropSec": 1.5
+  },
+  "pipeline": {
+    "charterVersion": "2.0",
+    "audioTimingSchema": "../../pipeline/schemas/audio-timing.schema.json",
+    "storyRecipe": "docs/psychological-horror-story-recipe.md",
+    "visemes": ["rest"],
+    "dialoguePolicy": "narrator-only-zero-to-minimal-dialogue"
+  },
+  "cast": {
+    "speakers": ["Narrator"],
+    "voiceOffSpeakers": ["Narrator"],
+    "narratorDirection": "calm-hushed-low-eerie-indonesian-storyteller-115-to-130-wpm",
+    "spokenWordBudgetEp2Plus": "190-250"
+  },
+  "world": {
+    "overlapWithCeritakomu": false,
+    "episodeFormat": "standalone-one-shot",
+    "fypSafety": "atmospheric-psychological-dread-only-no-gore-violence-self-harm-no-budi",
+    "endCardTransition": {
+      "durationFrames": 72,
+      "brandStamp": "KOMTIS — KOMU MISTIS",
+      "rebrandSwappable": true
+    }
+  },
+  "testSlate": {
+    "modularSet": "komtis-kosan-modular-v1",
+    "episodes": [
+      {
+        "id": "ep1",
+        "workingTitle": "Sandal di Depan Kamar 04",
+        "pitchRef": "Pitch 1 (door-number aligned to Door 04)",
+        "targetSec": 145,
+        "protagonist": "Raka"
+      }
+    ]
+  },
+  "sets": ["komtis-kosan-modular-v1"],
+  "frozenAssets": {
+    "characters": [],
+    "sets": []
+  }
+}

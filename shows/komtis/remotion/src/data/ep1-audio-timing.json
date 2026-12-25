@@ -1,0 +1,3364 @@
+{
+  "schemaVersion": "1.0",
+  "showId": "komtis",
+  "episodeId": "ep1-sandal-kamar-04",
+  "fps": 24,
+  "durationSec": 144.167,
+  "durationFrames": 3460,
+  "masterAudio": "komtis-ep1-master.wav",
+  "lines": [
+    {
+      "id": "N01a",
+      "speaker": "Narrator",
+      "text": "Kalau kamu baru pindah ke kosan ini,",
+      "caption": "Kalau kamu baru pindah\nke kosan ini,",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 0.25,
+      "endSec": 2.375,
+      "startFrame": 6,
+      "endFrame": 57,
+      "words": [
+        {
+          "word": "Kalau",
+          "startSec": 0.25,
+          "endSec": 0.616,
+          "startFrame": 6,
+          "endFrame": 15
+        },
+        {
+          "word": "kamu",
+          "startSec": 0.616,
+          "endSec": 0.909,
+          "startFrame": 15,
+          "endFrame": 22
+        },
+        {
+          "word": "baru",
+          "startSec": 0.909,
+          "endSec": 1.203,
+          "startFrame": 22,
+          "endFrame": 29
+        },
+        {
+          "word": "pindah",
+          "startSec": 1.203,
+          "endSec": 1.642,
+          "startFrame": 29,
+          "endFrame": 39
+        },
+        {
+          "word": "ke",
+          "startSec": 1.642,
+          "endSec": 1.789,
+          "startFrame": 39,
+          "endFrame": 43
+        },
+        {
+          "word": "kosan",
+          "startSec": 1.789,
+          "endSec": 2.155,
+          "startFrame": 43,
+          "endFrame": 52
+        },
+        {
+          "word": "ini,",
+          "startSec": 2.155,
+          "endSec": 2.375,
+          "startFrame": 52,
+          "endFrame": 57
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 6,
+          "endFrame": 57,
+          "startSec": 0.25,
+          "endSec": 2.375
+        }
+      ]
+    },
+    {
+      "id": "N01b",
+      "speaker": "Narrator",
+      "text": "dan ada sandal jepit hijau kusam di depan pintumu...",
+      "caption": "dan ada sandal jepit hijau\nkusam di depan pintumu...",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 3.167,
+      "endSec": 6.5,
+      "startFrame": 76,
+      "endFrame": 156,
+      "words": [
+        {
+          "word": "dan",
+          "startSec": 3.167,
+          "endSec": 3.411,
+          "startFrame": 76,
+          "endFrame": 82
+        },
+        {
+          "word": "ada",
+          "startSec": 3.411,
+          "endSec": 3.654,
+          "startFrame": 82,
+          "endFrame": 88
+        },
+        {
+          "word": "sandal",
+          "startSec": 3.654,
+          "endSec": 4.142,
+          "startFrame": 88,
+          "endFrame": 99
+        },
+        {
+          "word": "jepit",
+          "startSec": 4.142,
+          "endSec": 4.549,
+          "startFrame": 99,
+          "endFrame": 109
+        },
+        {
+          "word": "hijau",
+          "startSec": 4.549,
+          "endSec": 4.955,
+          "startFrame": 109,
+          "endFrame": 119
+        },
+        {
+          "word": "kusam",
+          "startSec": 4.955,
+          "endSec": 5.362,
+          "startFrame": 119,
+          "endFrame": 129
+        },
+        {
+          "word": "di",
+          "startSec": 5.362,
+          "endSec": 5.524,
+          "startFrame": 129,
+          "endFrame": 133
+        },
+        {
+          "word": "depan",
+          "startSec": 5.524,
+          "endSec": 5.931,
+          "startFrame": 133,
+          "endFrame": 142
+        },
+        {
+          "word": "pintumu...",
+          "startSec": 5.931,
+          "endSec": 6.5,
+          "startFrame": 142,
+          "endFrame": 156
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 76,
+          "endFrame": 156,
+          "startSec": 3.167,
+          "endSec": 6.5
+        }
+      ]
+    },
+    {
+      "id": "N01c",
+      "speaker": "Narrator",
+      "text": "...jangan pernah dipindahkan.",
+      "caption": "...jangan pernah\ndipindahkan.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 7.25,
+      "endSec": 8.333,
+      "startFrame": 174,
+      "endFrame": 200,
+      "words": [
+        {
+          "word": "...jangan",
+          "startSec": 7.25,
+          "endSec": 7.533,
+          "startFrame": 174,
+          "endFrame": 181
+        },
+        {
+          "word": "pernah",
+          "startSec": 7.533,
+          "endSec": 7.815,
+          "startFrame": 181,
+          "endFrame": 188
+        },
+        {
+          "word": "dipindahkan.",
+          "startSec": 7.815,
+          "endSec": 8.333,
+          "startFrame": 188,
+          "endFrame": 200
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 174,
+          "endFrame": 200,
+          "startSec": 7.25,
+          "endSec": 8.333
+        }
+      ]
+    },
+    {
+      "id": "N02a",
+      "speaker": "Narrator",
+      "text": "Itu aturan pertama yang nggak pernah tertulis",
+      "caption": "Itu aturan pertama yang\nnggak pernah tertulis",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 8.625,
+      "endSec": 11.25,
+      "startFrame": 207,
+      "endFrame": 270,
+      "words": [
+        {
+          "word": "Itu",
+          "startSec": 8.625,
+          "endSec": 8.827,
+          "startFrame": 207,
+          "endFrame": 212
+        },
+        {
+          "word": "aturan",
+          "startSec": 8.827,
+          "endSec": 9.231,
+          "startFrame": 212,
+          "endFrame": 222
+        },
+        {
+          "word": "pertama",
+          "startSec": 9.231,
+          "endSec": 9.702,
+          "startFrame": 222,
+          "endFrame": 233
+        },
+        {
+          "word": "yang",
+          "startSec": 9.702,
+          "endSec": 9.971,
+          "startFrame": 233,
+          "endFrame": 239
+        },
+        {
+          "word": "nggak",
+          "startSec": 9.971,
+          "endSec": 10.308,
+          "startFrame": 239,
+          "endFrame": 247
+        },
+        {
+          "word": "pernah",
+          "startSec": 10.308,
+          "endSec": 10.712,
+          "startFrame": 247,
+          "endFrame": 257
+        },
+        {
+          "word": "tertulis",
+          "startSec": 10.712,
+          "endSec": 11.25,
+          "startFrame": 257,
+          "endFrame": 270
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 207,
+          "endFrame": 270,
+          "startSec": 8.625,
+          "endSec": 11.25
+        }
+      ]
+    },
+    {
+      "id": "N02b",
+      "speaker": "Narrator",
+      "text": "di dinding lorong.",
+      "caption": "di dinding lorong.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 11.5,
+      "endSec": 13.125,
+      "startFrame": 276,
+      "endFrame": 315,
+      "words": [
+        {
+          "word": "di",
+          "startSec": 11.5,
+          "endSec": 11.717,
+          "startFrame": 276,
+          "endFrame": 281
+        },
+        {
+          "word": "dinding",
+          "startSec": 11.717,
+          "endSec": 12.475,
+          "startFrame": 281,
+          "endFrame": 299
+        },
+        {
+          "word": "lorong.",
+          "startSec": 12.475,
+          "endSec": 13.125,
+          "startFrame": 299,
+          "endFrame": 315
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 276,
+          "endFrame": 315,
+          "startSec": 11.5,
+          "endSec": 13.125
+        }
+      ]
+    },
+    {
+      "id": "N03a",
+      "speaker": "Narrator",
+      "text": "Malam pertama Raka di kamar nol empat,",
+      "caption": "Malam pertama Raka di\nkamar nol empat,",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 13.417,
+      "endSec": 16.333,
+      "startFrame": 322,
+      "endFrame": 392,
+      "words": [
+        {
+          "word": "Malam",
+          "startSec": 13.417,
+          "endSec": 13.887,
+          "startFrame": 322,
+          "endFrame": 333
+        },
+        {
+          "word": "pertama",
+          "startSec": 13.887,
+          "endSec": 14.546,
+          "startFrame": 333,
+          "endFrame": 349
+        },
+        {
+          "word": "Raka",
+          "startSec": 14.546,
+          "endSec": 14.922,
+          "startFrame": 349,
+          "endFrame": 358
+        },
+        {
+          "word": "di",
+          "startSec": 14.922,
+          "endSec": 15.11,
+          "startFrame": 358,
+          "endFrame": 363
+        },
+        {
+          "word": "kamar",
+          "startSec": 15.11,
+          "endSec": 15.581,
+          "startFrame": 363,
+          "endFrame": 374
+        },
+        {
+          "word": "nol",
+          "startSec": 15.581,
+          "endSec": 15.863,
+          "startFrame": 374,
+          "endFrame": 381
+        },
+        {
+          "word": "empat,",
+          "startSec": 15.863,
+          "endSec": 16.333,
+          "startFrame": 381,
+          "endFrame": 392
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 322,
+          "endFrame": 392,
+          "startSec": 13.417,
+          "endSec": 16.333
+        }
+      ]
+    },
+    {
+      "id": "N03b",
+      "speaker": "Narrator",
+      "text": "suasana lorong sudah sepi sekali.",
+      "caption": "suasana lorong sudah\nsepi sekali.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 17.042,
+      "endSec": 19.583,
+      "startFrame": 409,
+      "endFrame": 470,
+      "words": [
+        {
+          "word": "suasana",
+          "startSec": 17.042,
+          "endSec": 17.677,
+          "startFrame": 409,
+          "endFrame": 424
+        },
+        {
+          "word": "lorong",
+          "startSec": 17.677,
+          "endSec": 18.222,
+          "startFrame": 424,
+          "endFrame": 437
+        },
+        {
+          "word": "sudah",
+          "startSec": 18.222,
+          "endSec": 18.676,
+          "startFrame": 437,
+          "endFrame": 448
+        },
+        {
+          "word": "sepi",
+          "startSec": 18.676,
+          "endSec": 19.039,
+          "startFrame": 448,
+          "endFrame": 457
+        },
+        {
+          "word": "sekali.",
+          "startSec": 19.039,
+          "endSec": 19.583,
+          "startFrame": 457,
+          "endFrame": 470
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 409,
+          "endFrame": 470,
+          "startSec": 17.042,
+          "endSec": 19.583
+        }
+      ]
+    },
+    {
+      "id": "N04a",
+      "speaker": "Narrator",
+      "text": "Di samping sandal jepit milik Raka,",
+      "caption": "Di samping sandal jepit\nmilik Raka,",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 19.875,
+      "endSec": 21.958,
+      "startFrame": 477,
+      "endFrame": 527,
+      "words": [
+        {
+          "word": "Di",
+          "startSec": 19.875,
+          "endSec": 20.019,
+          "startFrame": 477,
+          "endFrame": 480
+        },
+        {
+          "word": "samping",
+          "startSec": 20.019,
+          "endSec": 20.522,
+          "startFrame": 480,
+          "endFrame": 493
+        },
+        {
+          "word": "sandal",
+          "startSec": 20.522,
+          "endSec": 20.953,
+          "startFrame": 493,
+          "endFrame": 503
+        },
+        {
+          "word": "jepit",
+          "startSec": 20.953,
+          "endSec": 21.312,
+          "startFrame": 503,
+          "endFrame": 511
+        },
+        {
+          "word": "milik",
+          "startSec": 21.312,
+          "endSec": 21.671,
+          "startFrame": 511,
+          "endFrame": 520
+        },
+        {
+          "word": "Raka,",
+          "startSec": 21.671,
+          "endSec": 21.958,
+          "startFrame": 520,
+          "endFrame": 527
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 477,
+          "endFrame": 527,
+          "startSec": 19.875,
+          "endSec": 21.958
+        }
+      ]
+    },
+    {
+      "id": "N04b",
+      "speaker": "Narrator",
+      "text": "ada sepasang sandal jepit hijau kusam.",
+      "caption": "ada sepasang sandal jepit\nhijau kusam.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 22.583,
+      "endSec": 25.458,
+      "startFrame": 542,
+      "endFrame": 611,
+      "words": [
+        {
+          "word": "ada",
+          "startSec": 22.583,
+          "endSec": 22.853,
+          "startFrame": 542,
+          "endFrame": 548
+        },
+        {
+          "word": "sepasang",
+          "startSec": 22.853,
+          "endSec": 23.572,
+          "startFrame": 548,
+          "endFrame": 566
+        },
+        {
+          "word": "sandal",
+          "startSec": 23.572,
+          "endSec": 24.111,
+          "startFrame": 566,
+          "endFrame": 579
+        },
+        {
+          "word": "jepit",
+          "startSec": 24.111,
+          "endSec": 24.56,
+          "startFrame": 579,
+          "endFrame": 589
+        },
+        {
+          "word": "hijau",
+          "startSec": 24.56,
+          "endSec": 25.009,
+          "startFrame": 589,
+          "endFrame": 600
+        },
+        {
+          "word": "kusam.",
+          "startSec": 25.009,
+          "endSec": 25.458,
+          "startFrame": 600,
+          "endFrame": 611
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 542,
+          "endFrame": 611,
+          "startSec": 22.583,
+          "endSec": 25.458
+        }
+      ]
+    },
+    {
+      "id": "N05a",
+      "speaker": "Narrator",
+      "text": "Ujungnya mengarah masuk ke pintu.",
+      "caption": "Ujungnya mengarah masuk\nke pintu.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 25.75,
+      "endSec": 28.5,
+      "startFrame": 618,
+      "endFrame": 684,
+      "words": [
+        {
+          "word": "Ujungnya",
+          "startSec": 25.75,
+          "endSec": 26.536,
+          "startFrame": 618,
+          "endFrame": 637
+        },
+        {
+          "word": "mengarah",
+          "startSec": 26.536,
+          "endSec": 27.321,
+          "startFrame": 637,
+          "endFrame": 656
+        },
+        {
+          "word": "masuk",
+          "startSec": 27.321,
+          "endSec": 27.812,
+          "startFrame": 656,
+          "endFrame": 667
+        },
+        {
+          "word": "ke",
+          "startSec": 27.812,
+          "endSec": 28.009,
+          "startFrame": 667,
+          "endFrame": 672
+        },
+        {
+          "word": "pintu.",
+          "startSec": 28.009,
+          "endSec": 28.5,
+          "startFrame": 672,
+          "endFrame": 684
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 618,
+          "endFrame": 684,
+          "startSec": 25.75,
+          "endSec": 28.5
+        }
+      ]
+    },
+    {
+      "id": "N05b",
+      "speaker": "Narrator",
+      "text": "Seperti pemiliknya masih menunggu di luar.",
+      "caption": "Seperti pemiliknya masih\nmenunggu di luar.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 29.25,
+      "endSec": 31.75,
+      "startFrame": 702,
+      "endFrame": 762,
+      "words": [
+        {
+          "word": "Seperti",
+          "startSec": 29.25,
+          "endSec": 29.736,
+          "startFrame": 702,
+          "endFrame": 714
+        },
+        {
+          "word": "pemiliknya",
+          "startSec": 29.736,
+          "endSec": 30.431,
+          "startFrame": 714,
+          "endFrame": 730
+        },
+        {
+          "word": "masih",
+          "startSec": 30.431,
+          "endSec": 30.778,
+          "startFrame": 730,
+          "endFrame": 739
+        },
+        {
+          "word": "menunggu",
+          "startSec": 30.778,
+          "endSec": 31.333,
+          "startFrame": 739,
+          "endFrame": 752
+        },
+        {
+          "word": "di",
+          "startSec": 31.333,
+          "endSec": 31.472,
+          "startFrame": 752,
+          "endFrame": 755
+        },
+        {
+          "word": "luar.",
+          "startSec": 31.472,
+          "endSec": 31.75,
+          "startFrame": 755,
+          "endFrame": 762
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 702,
+          "endFrame": 762,
+          "startSec": 29.25,
+          "endSec": 31.75
+        }
+      ]
+    },
+    {
+      "id": "N06a",
+      "speaker": "Narrator",
+      "text": "Raka cuma mengira",
+      "caption": "Raka cuma mengira",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 32.042,
+      "endSec": 33.458,
+      "startFrame": 769,
+      "endFrame": 803,
+      "words": [
+        {
+          "word": "Raka",
+          "startSec": 32.042,
+          "endSec": 32.419,
+          "startFrame": 769,
+          "endFrame": 778
+        },
+        {
+          "word": "cuma",
+          "startSec": 32.419,
+          "endSec": 32.797,
+          "startFrame": 778,
+          "endFrame": 787
+        },
+        {
+          "word": "mengira",
+          "startSec": 32.797,
+          "endSec": 33.458,
+          "startFrame": 787,
+          "endFrame": 803
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 769,
+          "endFrame": 803,
+          "startSec": 32.042,
+          "endSec": 33.458
+        }
+      ]
+    },
+    {
+      "id": "N06b",
+      "speaker": "Narrator",
+      "text": "itu punya tetangga yang lupa",
+      "caption": "itu punya tetangga yang lupa",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 33.792,
+      "endSec": 35.458,
+      "startFrame": 811,
+      "endFrame": 851,
+      "words": [
+        {
+          "word": "itu",
+          "startSec": 33.792,
+          "endSec": 34.0,
+          "startFrame": 811,
+          "endFrame": 816
+        },
+        {
+          "word": "punya",
+          "startSec": 34.0,
+          "endSec": 34.347,
+          "startFrame": 816,
+          "endFrame": 824
+        },
+        {
+          "word": "tetangga",
+          "startSec": 34.347,
+          "endSec": 34.903,
+          "startFrame": 824,
+          "endFrame": 838
+        },
+        {
+          "word": "yang",
+          "startSec": 34.903,
+          "endSec": 35.181,
+          "startFrame": 838,
+          "endFrame": 844
+        },
+        {
+          "word": "lupa",
+          "startSec": 35.181,
+          "endSec": 35.458,
+          "startFrame": 844,
+          "endFrame": 851
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 811,
+          "endFrame": 851,
+          "startSec": 33.792,
+          "endSec": 35.458
+        }
+      ]
+    },
+    {
+      "id": "N06c",
+      "speaker": "Narrator",
+      "text": "membawa pulang sandalnya.",
+      "caption": "membawa pulang sandalnya.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 35.708,
+      "endSec": 36.625,
+      "startFrame": 857,
+      "endFrame": 879,
+      "words": [
+        {
+          "word": "membawa",
+          "startSec": 35.708,
+          "endSec": 36.0,
+          "startFrame": 857,
+          "endFrame": 864
+        },
+        {
+          "word": "pulang",
+          "startSec": 36.0,
+          "endSec": 36.25,
+          "startFrame": 864,
+          "endFrame": 870
+        },
+        {
+          "word": "sandalnya.",
+          "startSec": 36.25,
+          "endSec": 36.625,
+          "startFrame": 870,
+          "endFrame": 879
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 857,
+          "endFrame": 879,
+          "startSec": 35.708,
+          "endSec": 36.625
+        }
+      ]
+    },
+    {
+      "id": "N07a",
+      "speaker": "Narrator",
+      "text": "Malam itu,",
+      "caption": "Malam itu,",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 36.917,
+      "endSec": 37.625,
+      "startFrame": 886,
+      "endFrame": 903,
+      "words": [
+        {
+          "word": "Malam",
+          "startSec": 36.917,
+          "endSec": 37.359,
+          "startFrame": 886,
+          "endFrame": 897
+        },
+        {
+          "word": "itu,",
+          "startSec": 37.359,
+          "endSec": 37.625,
+          "startFrame": 897,
+          "endFrame": 903
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 886,
+          "endFrame": 903,
+          "startSec": 36.917,
+          "endSec": 37.625
+        }
+      ]
+    },
+    {
+      "id": "N07b",
+      "speaker": "Narrator",
+      "text": "ia melangkah melewatinya...",
+      "caption": "ia melangkah melewatinya...",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 38.208,
+      "endSec": 39.542,
+      "startFrame": 917,
+      "endFrame": 949,
+      "words": [
+        {
+          "word": "ia",
+          "startSec": 38.208,
+          "endSec": 38.33,
+          "startFrame": 917,
+          "endFrame": 920
+        },
+        {
+          "word": "melangkah",
+          "startSec": 38.33,
+          "endSec": 38.875,
+          "startFrame": 920,
+          "endFrame": 933
+        },
+        {
+          "word": "melewatinya...",
+          "startSec": 38.875,
+          "endSec": 39.542,
+          "startFrame": 933,
+          "endFrame": 949
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 917,
+          "endFrame": 949,
+          "startSec": 38.208,
+          "endSec": 39.542
+        }
+      ]
+    },
+    {
+      "id": "N07c",
+      "speaker": "Narrator",
+      "text": "lalu menutup pintu rapat-rapat.",
+      "caption": "lalu menutup pintu\nrapat-rapat.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 40.167,
+      "endSec": 41.792,
+      "startFrame": 964,
+      "endFrame": 1003,
+      "words": [
+        {
+          "word": "lalu",
+          "startSec": 40.167,
+          "endSec": 40.407,
+          "startFrame": 964,
+          "endFrame": 970
+        },
+        {
+          "word": "menutup",
+          "startSec": 40.407,
+          "endSec": 40.829,
+          "startFrame": 970,
+          "endFrame": 980
+        },
+        {
+          "word": "pintu",
+          "startSec": 40.829,
+          "endSec": 41.13,
+          "startFrame": 980,
+          "endFrame": 987
+        },
+        {
+          "word": "rapat-rapat.",
+          "startSec": 41.13,
+          "endSec": 41.792,
+          "startFrame": 987,
+          "endFrame": 1003
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 964,
+          "endFrame": 1003,
+          "startSec": 40.167,
+          "endSec": 41.792
+        }
+      ]
+    },
+    {
+      "id": "N08a",
+      "speaker": "Narrator",
+      "text": "Malam kedua, Raka risih.",
+      "caption": "Malam kedua, Raka risih.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 42.167,
+      "endSec": 44.167,
+      "startFrame": 1012,
+      "endFrame": 1060,
+      "words": [
+        {
+          "word": "Malam",
+          "startSec": 42.167,
+          "endSec": 42.693,
+          "startFrame": 1012,
+          "endFrame": 1025
+        },
+        {
+          "word": "kedua,",
+          "startSec": 42.693,
+          "endSec": 43.219,
+          "startFrame": 1025,
+          "endFrame": 1037
+        },
+        {
+          "word": "Raka",
+          "startSec": 43.219,
+          "endSec": 43.64,
+          "startFrame": 1037,
+          "endFrame": 1047
+        },
+        {
+          "word": "risih.",
+          "startSec": 43.64,
+          "endSec": 44.167,
+          "startFrame": 1047,
+          "endFrame": 1060
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1012,
+          "endFrame": 1060,
+          "startSec": 42.167,
+          "endSec": 44.167
+        }
+      ]
+    },
+    {
+      "id": "N08b",
+      "speaker": "Narrator",
+      "text": "Ia menggeser sandal itu ke rak sepatu di ujung lorong.",
+      "caption": "Ia menggeser sandal itu ke\nrak sepatu di ujung lorong.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 44.875,
+      "endSec": 47.833,
+      "startFrame": 1077,
+      "endFrame": 1148,
+      "words": [
+        {
+          "word": "Ia",
+          "startSec": 44.875,
+          "endSec": 45.009,
+          "startFrame": 1077,
+          "endFrame": 1080
+        },
+        {
+          "word": "menggeser",
+          "startSec": 45.009,
+          "endSec": 45.615,
+          "startFrame": 1080,
+          "endFrame": 1095
+        },
+        {
+          "word": "sandal",
+          "startSec": 45.615,
+          "endSec": 46.018,
+          "startFrame": 1095,
+          "endFrame": 1104
+        },
+        {
+          "word": "itu",
+          "startSec": 46.018,
+          "endSec": 46.22,
+          "startFrame": 1104,
+          "endFrame": 1109
+        },
+        {
+          "word": "ke",
+          "startSec": 46.22,
+          "endSec": 46.354,
+          "startFrame": 1109,
+          "endFrame": 1112
+        },
+        {
+          "word": "rak",
+          "startSec": 46.354,
+          "endSec": 46.556,
+          "startFrame": 1112,
+          "endFrame": 1117
+        },
+        {
+          "word": "sepatu",
+          "startSec": 46.556,
+          "endSec": 46.959,
+          "startFrame": 1117,
+          "endFrame": 1127
+        },
+        {
+          "word": "di",
+          "startSec": 46.959,
+          "endSec": 47.094,
+          "startFrame": 1127,
+          "endFrame": 1130
+        },
+        {
+          "word": "ujung",
+          "startSec": 47.094,
+          "endSec": 47.43,
+          "startFrame": 1130,
+          "endFrame": 1138
+        },
+        {
+          "word": "lorong.",
+          "startSec": 47.43,
+          "endSec": 47.833,
+          "startFrame": 1138,
+          "endFrame": 1148
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1077,
+          "endFrame": 1148,
+          "startSec": 44.875,
+          "endSec": 47.833
+        }
+      ]
+    },
+    {
+      "id": "N09a",
+      "speaker": "Narrator",
+      "text": "Ia mengunci grendel pintu kamar nol empat,",
+      "caption": "Ia mengunci grendel pintu\nkamar nol empat,",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 48.125,
+      "endSec": 50.583,
+      "startFrame": 1155,
+      "endFrame": 1214,
+      "words": [
+        {
+          "word": "Ia",
+          "startSec": 48.125,
+          "endSec": 48.265,
+          "startFrame": 1155,
+          "endFrame": 1158
+        },
+        {
+          "word": "mengunci",
+          "startSec": 48.265,
+          "endSec": 48.827,
+          "startFrame": 1158,
+          "endFrame": 1172
+        },
+        {
+          "word": "grendel",
+          "startSec": 48.827,
+          "endSec": 49.319,
+          "startFrame": 1172,
+          "endFrame": 1184
+        },
+        {
+          "word": "pintu",
+          "startSec": 49.319,
+          "endSec": 49.67,
+          "startFrame": 1184,
+          "endFrame": 1192
+        },
+        {
+          "word": "kamar",
+          "startSec": 49.67,
+          "endSec": 50.021,
+          "startFrame": 1192,
+          "endFrame": 1201
+        },
+        {
+          "word": "nol",
+          "startSec": 50.021,
+          "endSec": 50.232,
+          "startFrame": 1201,
+          "endFrame": 1206
+        },
+        {
+          "word": "empat,",
+          "startSec": 50.232,
+          "endSec": 50.583,
+          "startFrame": 1206,
+          "endFrame": 1214
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1155,
+          "endFrame": 1214,
+          "startSec": 48.125,
+          "endSec": 50.583
+        }
+      ]
+    },
+    {
+      "id": "N09b",
+      "speaker": "Narrator",
+      "text": "lalu mematikan lampu.",
+      "caption": "lalu mematikan lampu.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 51.167,
+      "endSec": 52.375,
+      "startFrame": 1228,
+      "endFrame": 1257,
+      "words": [
+        {
+          "word": "lalu",
+          "startSec": 51.167,
+          "endSec": 51.435,
+          "startFrame": 1228,
+          "endFrame": 1234
+        },
+        {
+          "word": "mematikan",
+          "startSec": 51.435,
+          "endSec": 52.039,
+          "startFrame": 1234,
+          "endFrame": 1249
+        },
+        {
+          "word": "lampu.",
+          "startSec": 52.039,
+          "endSec": 52.375,
+          "startFrame": 1249,
+          "endFrame": 1257
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1228,
+          "endFrame": 1257,
+          "startSec": 51.167,
+          "endSec": 52.375
+        }
+      ]
+    },
+    {
+      "id": "N10a",
+      "speaker": "Narrator",
+      "text": "Tapi dari celah bawah pintu kamar nol empat...",
+      "caption": "Tapi dari celah bawah pintu\nkamar nol empat...",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 52.708,
+      "endSec": 54.833,
+      "startFrame": 1265,
+      "endFrame": 1316,
+      "words": [
+        {
+          "word": "Tapi",
+          "startSec": 52.708,
+          "endSec": 52.944,
+          "startFrame": 1265,
+          "endFrame": 1271
+        },
+        {
+          "word": "dari",
+          "startSec": 52.944,
+          "endSec": 53.181,
+          "startFrame": 1271,
+          "endFrame": 1276
+        },
+        {
+          "word": "celah",
+          "startSec": 53.181,
+          "endSec": 53.476,
+          "startFrame": 1276,
+          "endFrame": 1283
+        },
+        {
+          "word": "bawah",
+          "startSec": 53.476,
+          "endSec": 53.771,
+          "startFrame": 1283,
+          "endFrame": 1290
+        },
+        {
+          "word": "pintu",
+          "startSec": 53.771,
+          "endSec": 54.066,
+          "startFrame": 1290,
+          "endFrame": 1298
+        },
+        {
+          "word": "kamar",
+          "startSec": 54.066,
+          "endSec": 54.361,
+          "startFrame": 1298,
+          "endFrame": 1305
+        },
+        {
+          "word": "nol",
+          "startSec": 54.361,
+          "endSec": 54.538,
+          "startFrame": 1305,
+          "endFrame": 1309
+        },
+        {
+          "word": "empat...",
+          "startSec": 54.538,
+          "endSec": 54.833,
+          "startFrame": 1309,
+          "endFrame": 1316
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1265,
+          "endFrame": 1316,
+          "startSec": 52.708,
+          "endSec": 54.833
+        }
+      ]
+    },
+    {
+      "id": "N10b",
+      "speaker": "Narrator",
+      "text": "bayangan dua telapak kaki diam menunggu.",
+      "caption": "bayangan dua telapak kaki\ndiam menunggu.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 55.417,
+      "endSec": 58.333,
+      "startFrame": 1330,
+      "endFrame": 1400,
+      "words": [
+        {
+          "word": "bayangan",
+          "startSec": 55.417,
+          "endSec": 56.103,
+          "startFrame": 1330,
+          "endFrame": 1346
+        },
+        {
+          "word": "dua",
+          "startSec": 56.103,
+          "endSec": 56.36,
+          "startFrame": 1346,
+          "endFrame": 1353
+        },
+        {
+          "word": "telapak",
+          "startSec": 56.36,
+          "endSec": 56.961,
+          "startFrame": 1353,
+          "endFrame": 1367
+        },
+        {
+          "word": "kaki",
+          "startSec": 56.961,
+          "endSec": 57.304,
+          "startFrame": 1367,
+          "endFrame": 1375
+        },
+        {
+          "word": "diam",
+          "startSec": 57.304,
+          "endSec": 57.647,
+          "startFrame": 1375,
+          "endFrame": 1384
+        },
+        {
+          "word": "menunggu.",
+          "startSec": 57.647,
+          "endSec": 58.333,
+          "startFrame": 1384,
+          "endFrame": 1400
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1330,
+          "endFrame": 1400,
+          "startSec": 55.417,
+          "endSec": 58.333
+        }
+      ]
+    },
+    {
+      "id": "N11a",
+      "speaker": "Narrator",
+      "text": "Padahal sandal jepit hijau kusam tadi",
+      "caption": "Padahal sandal jepit hijau\nkusam tadi",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 58.625,
+      "endSec": 61.667,
+      "startFrame": 1407,
+      "endFrame": 1480,
+      "words": [
+        {
+          "word": "Padahal",
+          "startSec": 58.625,
+          "endSec": 59.29,
+          "startFrame": 1407,
+          "endFrame": 1423
+        },
+        {
+          "word": "sandal",
+          "startSec": 59.29,
+          "endSec": 59.861,
+          "startFrame": 1423,
+          "endFrame": 1437
+        },
+        {
+          "word": "jepit",
+          "startSec": 59.861,
+          "endSec": 60.336,
+          "startFrame": 1437,
+          "endFrame": 1448
+        },
+        {
+          "word": "hijau",
+          "startSec": 60.336,
+          "endSec": 60.811,
+          "startFrame": 1448,
+          "endFrame": 1459
+        },
+        {
+          "word": "kusam",
+          "startSec": 60.811,
+          "endSec": 61.286,
+          "startFrame": 1459,
+          "endFrame": 1471
+        },
+        {
+          "word": "tadi",
+          "startSec": 61.286,
+          "endSec": 61.667,
+          "startFrame": 1471,
+          "endFrame": 1480
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1407,
+          "endFrame": 1480,
+          "startSec": 58.625,
+          "endSec": 61.667
+        }
+      ]
+    },
+    {
+      "id": "N11b",
+      "speaker": "Narrator",
+      "text": "masih kosong di ujung lorong.",
+      "caption": "masih kosong di ujung\nlorong.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 62.208,
+      "endSec": 64.375,
+      "startFrame": 1493,
+      "endFrame": 1545,
+      "words": [
+        {
+          "word": "masih",
+          "startSec": 62.208,
+          "endSec": 62.66,
+          "startFrame": 1493,
+          "endFrame": 1504
+        },
+        {
+          "word": "kosong",
+          "startSec": 62.66,
+          "endSec": 63.201,
+          "startFrame": 1504,
+          "endFrame": 1517
+        },
+        {
+          "word": "di",
+          "startSec": 63.201,
+          "endSec": 63.382,
+          "startFrame": 1517,
+          "endFrame": 1521
+        },
+        {
+          "word": "ujung",
+          "startSec": 63.382,
+          "endSec": 63.833,
+          "startFrame": 1521,
+          "endFrame": 1532
+        },
+        {
+          "word": "lorong.",
+          "startSec": 63.833,
+          "endSec": 64.375,
+          "startFrame": 1532,
+          "endFrame": 1545
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1493,
+          "endFrame": 1545,
+          "startSec": 62.208,
+          "endSec": 64.375
+        }
+      ]
+    },
+    {
+      "id": "N12a",
+      "speaker": "Narrator",
+      "text": "Tak ada siapa pun yang memakainya.",
+      "caption": "Tak ada siapa pun yang\nmemakainya.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 64.667,
+      "endSec": 66.958,
+      "startFrame": 1552,
+      "endFrame": 1607,
+      "words": [
+        {
+          "word": "Tak",
+          "startSec": 64.667,
+          "endSec": 64.912,
+          "startFrame": 1552,
+          "endFrame": 1558
+        },
+        {
+          "word": "ada",
+          "startSec": 64.912,
+          "endSec": 65.158,
+          "startFrame": 1558,
+          "endFrame": 1564
+        },
+        {
+          "word": "siapa",
+          "startSec": 65.158,
+          "endSec": 65.567,
+          "startFrame": 1564,
+          "endFrame": 1574
+        },
+        {
+          "word": "pun",
+          "startSec": 65.567,
+          "endSec": 65.812,
+          "startFrame": 1574,
+          "endFrame": 1579
+        },
+        {
+          "word": "yang",
+          "startSec": 65.812,
+          "endSec": 66.14,
+          "startFrame": 1579,
+          "endFrame": 1587
+        },
+        {
+          "word": "memakainya.",
+          "startSec": 66.14,
+          "endSec": 66.958,
+          "startFrame": 1587,
+          "endFrame": 1607
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1552,
+          "endFrame": 1607,
+          "startSec": 64.667,
+          "endSec": 66.958
+        }
+      ]
+    },
+    {
+      "id": "N12b",
+      "speaker": "Narrator",
+      "text": "Tak ada suara langkah.",
+      "caption": "Tak ada suara langkah.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 67.625,
+      "endSec": 69.042,
+      "startFrame": 1623,
+      "endFrame": 1657,
+      "words": [
+        {
+          "word": "Tak",
+          "startSec": 67.625,
+          "endSec": 67.861,
+          "startFrame": 1623,
+          "endFrame": 1629
+        },
+        {
+          "word": "ada",
+          "startSec": 67.861,
+          "endSec": 68.097,
+          "startFrame": 1629,
+          "endFrame": 1634
+        },
+        {
+          "word": "suara",
+          "startSec": 68.097,
+          "endSec": 68.491,
+          "startFrame": 1634,
+          "endFrame": 1644
+        },
+        {
+          "word": "langkah.",
+          "startSec": 68.491,
+          "endSec": 69.042,
+          "startFrame": 1644,
+          "endFrame": 1657
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1623,
+          "endFrame": 1657,
+          "startSec": 67.625,
+          "endSec": 69.042
+        }
+      ]
+    },
+    {
+      "id": "N13a",
+      "speaker": "Narrator",
+      "text": "Raka mencoba tenang.",
+      "caption": "Raka mencoba tenang.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 69.333,
+      "endSec": 70.583,
+      "startFrame": 1664,
+      "endFrame": 1694,
+      "words": [
+        {
+          "word": "Raka",
+          "startSec": 69.333,
+          "endSec": 69.627,
+          "startFrame": 1664,
+          "endFrame": 1671
+        },
+        {
+          "word": "mencoba",
+          "startSec": 69.627,
+          "endSec": 70.142,
+          "startFrame": 1671,
+          "endFrame": 1683
+        },
+        {
+          "word": "tenang.",
+          "startSec": 70.142,
+          "endSec": 70.583,
+          "startFrame": 1683,
+          "endFrame": 1694
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1664,
+          "endFrame": 1694,
+          "startSec": 69.333,
+          "endSec": 70.583
+        }
+      ]
+    },
+    {
+      "id": "N13b",
+      "speaker": "Narrator",
+      "text": "Mungkin cuma penghuni lain yang berdiri main ponsel.",
+      "caption": "Mungkin cuma penghuni lain\nyang berdiri main ponsel.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "NEUTRAL",
+      "startSec": 71.208,
+      "endSec": 74.583,
+      "startFrame": 1709,
+      "endFrame": 1790,
+      "words": [
+        {
+          "word": "Mungkin",
+          "startSec": 71.208,
+          "endSec": 71.745,
+          "startFrame": 1709,
+          "endFrame": 1722
+        },
+        {
+          "word": "cuma",
+          "startSec": 71.745,
+          "endSec": 72.052,
+          "startFrame": 1722,
+          "endFrame": 1729
+        },
+        {
+          "word": "penghuni",
+          "startSec": 72.052,
+          "endSec": 72.666,
+          "startFrame": 1729,
+          "endFrame": 1744
+        },
+        {
+          "word": "lain",
+          "startSec": 72.666,
+          "endSec": 72.973,
+          "startFrame": 1744,
+          "endFrame": 1751
+        },
+        {
+          "word": "yang",
+          "startSec": 72.973,
+          "endSec": 73.279,
+          "startFrame": 1751,
+          "endFrame": 1759
+        },
+        {
+          "word": "berdiri",
+          "startSec": 73.279,
+          "endSec": 73.816,
+          "startFrame": 1759,
+          "endFrame": 1772
+        },
+        {
+          "word": "main",
+          "startSec": 73.816,
+          "endSec": 74.123,
+          "startFrame": 1772,
+          "endFrame": 1779
+        },
+        {
+          "word": "ponsel.",
+          "startSec": 74.123,
+          "endSec": 74.583,
+          "startFrame": 1779,
+          "endFrame": 1790
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1709,
+          "endFrame": 1790,
+          "startSec": 71.208,
+          "endSec": 74.583
+        }
+      ]
+    },
+    {
+      "id": "N14a",
+      "speaker": "Narrator",
+      "text": "Lima menit lewat.",
+      "caption": "Lima menit lewat.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 74.875,
+      "endSec": 76.042,
+      "startFrame": 1797,
+      "endFrame": 1825,
+      "words": [
+        {
+          "word": "Lima",
+          "startSec": 74.875,
+          "endSec": 75.208,
+          "startFrame": 1797,
+          "endFrame": 1805
+        },
+        {
+          "word": "menit",
+          "startSec": 75.208,
+          "endSec": 75.625,
+          "startFrame": 1805,
+          "endFrame": 1815
+        },
+        {
+          "word": "lewat.",
+          "startSec": 75.625,
+          "endSec": 76.042,
+          "startFrame": 1815,
+          "endFrame": 1825
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1797,
+          "endFrame": 1825,
+          "startSec": 74.875,
+          "endSec": 76.042
+        }
+      ]
+    },
+    {
+      "id": "N14b",
+      "speaker": "Narrator",
+      "text": "Sepuluh menit lewat.",
+      "caption": "Sepuluh menit lewat.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 76.667,
+      "endSec": 78.125,
+      "startFrame": 1840,
+      "endFrame": 1875,
+      "words": [
+        {
+          "word": "Sepuluh",
+          "startSec": 76.667,
+          "endSec": 77.267,
+          "startFrame": 1840,
+          "endFrame": 1854
+        },
+        {
+          "word": "menit",
+          "startSec": 77.267,
+          "endSec": 77.696,
+          "startFrame": 1854,
+          "endFrame": 1865
+        },
+        {
+          "word": "lewat.",
+          "startSec": 77.696,
+          "endSec": 78.125,
+          "startFrame": 1865,
+          "endFrame": 1875
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1840,
+          "endFrame": 1875,
+          "startSec": 76.667,
+          "endSec": 78.125
+        }
+      ]
+    },
+    {
+      "id": "N14c",
+      "speaker": "Narrator",
+      "text": "Bayangan itu tak bergeser.",
+      "caption": "Bayangan itu tak bergeser.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 78.708,
+      "endSec": 80.333,
+      "startFrame": 1889,
+      "endFrame": 1928,
+      "words": [
+        {
+          "word": "Bayangan",
+          "startSec": 78.708,
+          "endSec": 79.299,
+          "startFrame": 1889,
+          "endFrame": 1903
+        },
+        {
+          "word": "itu",
+          "startSec": 79.299,
+          "endSec": 79.521,
+          "startFrame": 1903,
+          "endFrame": 1908
+        },
+        {
+          "word": "tak",
+          "startSec": 79.521,
+          "endSec": 79.742,
+          "startFrame": 1908,
+          "endFrame": 1914
+        },
+        {
+          "word": "bergeser.",
+          "startSec": 79.742,
+          "endSec": 80.333,
+          "startFrame": 1914,
+          "endFrame": 1928
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1889,
+          "endFrame": 1928,
+          "startSec": 78.708,
+          "endSec": 80.333
+        }
+      ]
+    },
+    {
+      "id": "N15a",
+      "speaker": "Narrator",
+      "text": "Kaki manusia biasa",
+      "caption": "Kaki manusia biasa",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 80.625,
+      "endSec": 81.625,
+      "startFrame": 1935,
+      "endFrame": 1959,
+      "words": [
+        {
+          "word": "Kaki",
+          "startSec": 80.625,
+          "endSec": 80.875,
+          "startFrame": 1935,
+          "endFrame": 1941
+        },
+        {
+          "word": "manusia",
+          "startSec": 80.875,
+          "endSec": 81.312,
+          "startFrame": 1941,
+          "endFrame": 1952
+        },
+        {
+          "word": "biasa",
+          "startSec": 81.312,
+          "endSec": 81.625,
+          "startFrame": 1952,
+          "endFrame": 1959
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1935,
+          "endFrame": 1959,
+          "startSec": 80.625,
+          "endSec": 81.625
+        }
+      ]
+    },
+    {
+      "id": "N15b",
+      "speaker": "Narrator",
+      "text": "pasti bergoyang kalau berdiri selama itu.",
+      "caption": "pasti bergoyang kalau\nberdiri selama itu.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 81.875,
+      "endSec": 84.333,
+      "startFrame": 1965,
+      "endFrame": 2024,
+      "words": [
+        {
+          "word": "pasti",
+          "startSec": 81.875,
+          "endSec": 82.226,
+          "startFrame": 1965,
+          "endFrame": 1973
+        },
+        {
+          "word": "bergoyang",
+          "startSec": 82.226,
+          "endSec": 82.858,
+          "startFrame": 1973,
+          "endFrame": 1989
+        },
+        {
+          "word": "kalau",
+          "startSec": 82.858,
+          "endSec": 83.21,
+          "startFrame": 1989,
+          "endFrame": 1997
+        },
+        {
+          "word": "berdiri",
+          "startSec": 83.21,
+          "endSec": 83.701,
+          "startFrame": 1997,
+          "endFrame": 2009
+        },
+        {
+          "word": "selama",
+          "startSec": 83.701,
+          "endSec": 84.123,
+          "startFrame": 2009,
+          "endFrame": 2019
+        },
+        {
+          "word": "itu.",
+          "startSec": 84.123,
+          "endSec": 84.333,
+          "startFrame": 2019,
+          "endFrame": 2024
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 1965,
+          "endFrame": 2024,
+          "startSec": 81.875,
+          "endSec": 84.333
+        }
+      ]
+    },
+    {
+      "id": "N16a",
+      "speaker": "Narrator",
+      "text": "Rasa penasaran akhirnya mengalahkan takut.",
+      "caption": "Rasa penasaran akhirnya\nmengalahkan takut.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 84.625,
+      "endSec": 87.583,
+      "startFrame": 2031,
+      "endFrame": 2102,
+      "words": [
+        {
+          "word": "Rasa",
+          "startSec": 84.625,
+          "endSec": 84.945,
+          "startFrame": 2031,
+          "endFrame": 2039
+        },
+        {
+          "word": "penasaran",
+          "startSec": 84.945,
+          "endSec": 85.664,
+          "startFrame": 2039,
+          "endFrame": 2056
+        },
+        {
+          "word": "akhirnya",
+          "startSec": 85.664,
+          "endSec": 86.304,
+          "startFrame": 2056,
+          "endFrame": 2071
+        },
+        {
+          "word": "mengalahkan",
+          "startSec": 86.304,
+          "endSec": 87.184,
+          "startFrame": 2071,
+          "endFrame": 2092
+        },
+        {
+          "word": "takut.",
+          "startSec": 87.184,
+          "endSec": 87.583,
+          "startFrame": 2092,
+          "endFrame": 2102
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2031,
+          "endFrame": 2102,
+          "startSec": 84.625,
+          "endSec": 87.583
+        }
+      ]
+    },
+    {
+      "id": "N16b",
+      "speaker": "Narrator",
+      "text": "Raka merunduk mendekati pintu.",
+      "caption": "Raka merunduk mendekati\npintu.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 88.167,
+      "endSec": 90.25,
+      "startFrame": 2116,
+      "endFrame": 2166,
+      "words": [
+        {
+          "word": "Raka",
+          "startSec": 88.167,
+          "endSec": 88.487,
+          "startFrame": 2116,
+          "endFrame": 2124
+        },
+        {
+          "word": "merunduk",
+          "startSec": 88.487,
+          "endSec": 89.128,
+          "startFrame": 2124,
+          "endFrame": 2139
+        },
+        {
+          "word": "mendekati",
+          "startSec": 89.128,
+          "endSec": 89.849,
+          "startFrame": 2139,
+          "endFrame": 2156
+        },
+        {
+          "word": "pintu.",
+          "startSec": 89.849,
+          "endSec": 90.25,
+          "startFrame": 2156,
+          "endFrame": 2166
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2116,
+          "endFrame": 2166,
+          "startSec": 88.167,
+          "endSec": 90.25
+        }
+      ]
+    },
+    {
+      "id": "N17a",
+      "speaker": "Narrator",
+      "text": "Tiba-tiba",
+      "caption": "Tiba-tiba",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 90.542,
+      "endSec": 91.208,
+      "startFrame": 2173,
+      "endFrame": 2189,
+      "words": [
+        {
+          "word": "Tiba-tiba",
+          "startSec": 90.542,
+          "endSec": 91.208,
+          "startFrame": 2173,
+          "endFrame": 2189
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2173,
+          "endFrame": 2189,
+          "startSec": 90.542,
+          "endSec": 91.208
+        }
+      ]
+    },
+    {
+      "id": "N17b",
+      "speaker": "Narrator",
+      "text": "terdengar suara karet sandal bergesek pelan di luar.",
+      "caption": "terdengar suara karet sandal\nbergesek pelan di luar.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 91.875,
+      "endSec": 95.25,
+      "startFrame": 2205,
+      "endFrame": 2286,
+      "words": [
+        {
+          "word": "terdengar",
+          "startSec": 91.875,
+          "endSec": 92.565,
+          "startFrame": 2205,
+          "endFrame": 2222
+        },
+        {
+          "word": "suara",
+          "startSec": 92.565,
+          "endSec": 92.949,
+          "startFrame": 2222,
+          "endFrame": 2231
+        },
+        {
+          "word": "karet",
+          "startSec": 92.949,
+          "endSec": 93.332,
+          "startFrame": 2231,
+          "endFrame": 2240
+        },
+        {
+          "word": "sandal",
+          "startSec": 93.332,
+          "endSec": 93.793,
+          "startFrame": 2240,
+          "endFrame": 2251
+        },
+        {
+          "word": "bergesek",
+          "startSec": 93.793,
+          "endSec": 94.406,
+          "startFrame": 2251,
+          "endFrame": 2266
+        },
+        {
+          "word": "pelan",
+          "startSec": 94.406,
+          "endSec": 94.79,
+          "startFrame": 2266,
+          "endFrame": 2275
+        },
+        {
+          "word": "di",
+          "startSec": 94.79,
+          "endSec": 94.943,
+          "startFrame": 2275,
+          "endFrame": 2279
+        },
+        {
+          "word": "luar.",
+          "startSec": 94.943,
+          "endSec": 95.25,
+          "startFrame": 2279,
+          "endFrame": 2286
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2205,
+          "endFrame": 2286,
+          "startSec": 91.875,
+          "endSec": 95.25
+        }
+      ]
+    },
+    {
+      "id": "N18a",
+      "speaker": "Narrator",
+      "text": "Lalu menjauh...",
+      "caption": "Lalu menjauh...",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 95.583,
+      "endSec": 96.5,
+      "startFrame": 2294,
+      "endFrame": 2316,
+      "words": [
+        {
+          "word": "Lalu",
+          "startSec": 95.583,
+          "endSec": 95.917,
+          "startFrame": 2294,
+          "endFrame": 2302
+        },
+        {
+          "word": "menjauh...",
+          "startSec": 95.917,
+          "endSec": 96.5,
+          "startFrame": 2302,
+          "endFrame": 2316
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2294,
+          "endFrame": 2316,
+          "startSec": 95.583,
+          "endSec": 96.5
+        }
+      ]
+    },
+    {
+      "id": "N18b",
+      "speaker": "Narrator",
+      "text": "pelan sekali...",
+      "caption": "pelan sekali...",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 97.375,
+      "endSec": 98.625,
+      "startFrame": 2337,
+      "endFrame": 2367,
+      "words": [
+        {
+          "word": "pelan",
+          "startSec": 97.375,
+          "endSec": 97.943,
+          "startFrame": 2337,
+          "endFrame": 2351
+        },
+        {
+          "word": "sekali...",
+          "startSec": 97.943,
+          "endSec": 98.625,
+          "startFrame": 2351,
+          "endFrame": 2367
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2337,
+          "endFrame": 2367,
+          "startSec": 97.375,
+          "endSec": 98.625
+        }
+      ]
+    },
+    {
+      "id": "N18c",
+      "speaker": "Narrator",
+      "text": "sampai lorong depan pintunya",
+      "caption": "sampai lorong depan pintunya",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 99.333,
+      "endSec": 101.375,
+      "startFrame": 2384,
+      "endFrame": 2433,
+      "words": [
+        {
+          "word": "sampai",
+          "startSec": 99.333,
+          "endSec": 99.823,
+          "startFrame": 2384,
+          "endFrame": 2396
+        },
+        {
+          "word": "lorong",
+          "startSec": 99.823,
+          "endSec": 100.313,
+          "startFrame": 2396,
+          "endFrame": 2408
+        },
+        {
+          "word": "depan",
+          "startSec": 100.313,
+          "endSec": 100.722,
+          "startFrame": 2408,
+          "endFrame": 2417
+        },
+        {
+          "word": "pintunya",
+          "startSec": 100.722,
+          "endSec": 101.375,
+          "startFrame": 2417,
+          "endFrame": 2433
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2384,
+          "endFrame": 2433,
+          "startSec": 99.333,
+          "endSec": 101.375
+        }
+      ]
+    },
+    {
+      "id": "N18d",
+      "speaker": "Narrator",
+      "text": "kembali terang.",
+      "caption": "kembali terang.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "HUSHED",
+      "startSec": 102.042,
+      "endSec": 102.917,
+      "startFrame": 2449,
+      "endFrame": 2470,
+      "words": [
+        {
+          "word": "kembali",
+          "startSec": 102.042,
+          "endSec": 102.513,
+          "startFrame": 2449,
+          "endFrame": 2460
+        },
+        {
+          "word": "terang.",
+          "startSec": 102.513,
+          "endSec": 102.917,
+          "startFrame": 2460,
+          "endFrame": 2470
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2449,
+          "endFrame": 2470,
+          "startSec": 102.042,
+          "endSec": 102.917
+        }
+      ]
+    },
+    {
+      "id": "N19",
+      "speaker": "Narrator",
+      "text": "Seharusnya Raka tetap diam di dalam sampai pagi datang.",
+      "caption": "Seharusnya Raka tetap diam\ndi dalam sampai pagi datang.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 103.208,
+      "endSec": 108.125,
+      "startFrame": 2477,
+      "endFrame": 2595,
+      "words": [
+        {
+          "word": "Seharusnya",
+          "startSec": 103.208,
+          "endSec": 104.277,
+          "startFrame": 2477,
+          "endFrame": 2503
+        },
+        {
+          "word": "Raka",
+          "startSec": 104.277,
+          "endSec": 104.705,
+          "startFrame": 2503,
+          "endFrame": 2513
+        },
+        {
+          "word": "tetap",
+          "startSec": 104.705,
+          "endSec": 105.239,
+          "startFrame": 2513,
+          "endFrame": 2526
+        },
+        {
+          "word": "diam",
+          "startSec": 105.239,
+          "endSec": 105.667,
+          "startFrame": 2526,
+          "endFrame": 2536
+        },
+        {
+          "word": "di",
+          "startSec": 105.667,
+          "endSec": 105.88,
+          "startFrame": 2536,
+          "endFrame": 2541
+        },
+        {
+          "word": "dalam",
+          "startSec": 105.88,
+          "endSec": 106.415,
+          "startFrame": 2541,
+          "endFrame": 2554
+        },
+        {
+          "word": "sampai",
+          "startSec": 106.415,
+          "endSec": 107.056,
+          "startFrame": 2554,
+          "endFrame": 2569
+        },
+        {
+          "word": "pagi",
+          "startSec": 107.056,
+          "endSec": 107.484,
+          "startFrame": 2569,
+          "endFrame": 2580
+        },
+        {
+          "word": "datang.",
+          "startSec": 107.484,
+          "endSec": 108.125,
+          "startFrame": 2580,
+          "endFrame": 2595
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2477,
+          "endFrame": 2595,
+          "startSec": 103.208,
+          "endSec": 108.125
+        }
+      ]
+    },
+    {
+      "id": "N20",
+      "speaker": "Narrator",
+      "text": "Tapi tangannya terlanjur membuka grendel pintu itu.",
+      "caption": "Tapi tangannya terlanjur\nmembuka grendel pintu itu.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "TENSE",
+      "startSec": 108.417,
+      "endSec": 112.0,
+      "startFrame": 2602,
+      "endFrame": 2688,
+      "words": [
+        {
+          "word": "Tapi",
+          "startSec": 108.417,
+          "endSec": 108.742,
+          "startFrame": 2602,
+          "endFrame": 2610
+        },
+        {
+          "word": "tangannya",
+          "startSec": 108.742,
+          "endSec": 109.475,
+          "startFrame": 2610,
+          "endFrame": 2627
+        },
+        {
+          "word": "terlanjur",
+          "startSec": 109.475,
+          "endSec": 110.208,
+          "startFrame": 2627,
+          "endFrame": 2645
+        },
+        {
+          "word": "membuka",
+          "startSec": 110.208,
+          "endSec": 110.778,
+          "startFrame": 2645,
+          "endFrame": 2659
+        },
+        {
+          "word": "grendel",
+          "startSec": 110.778,
+          "endSec": 111.348,
+          "startFrame": 2659,
+          "endFrame": 2672
+        },
+        {
+          "word": "pintu",
+          "startSec": 111.348,
+          "endSec": 111.756,
+          "startFrame": 2672,
+          "endFrame": 2682
+        },
+        {
+          "word": "itu.",
+          "startSec": 111.756,
+          "endSec": 112.0,
+          "startFrame": 2682,
+          "endFrame": 2688
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2602,
+          "endFrame": 2688,
+          "startSec": 108.417,
+          "endSec": 112.0
+        }
+      ]
+    },
+    {
+      "id": "N21a",
+      "speaker": "Narrator",
+      "text": "Kosong.",
+      "caption": "Kosong.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 112.375,
+      "endSec": 112.875,
+      "startFrame": 2697,
+      "endFrame": 2709,
+      "words": [
+        {
+          "word": "Kosong.",
+          "startSec": 112.375,
+          "endSec": 112.875,
+          "startFrame": 2697,
+          "endFrame": 2709
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2697,
+          "endFrame": 2709,
+          "startSec": 112.375,
+          "endSec": 112.875
+        }
+      ]
+    },
+    {
+      "id": "N21b",
+      "speaker": "Narrator",
+      "text": "Rak sepatu di ujung...",
+      "caption": "Rak sepatu di ujung...",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 114.042,
+      "endSec": 115.292,
+      "startFrame": 2737,
+      "endFrame": 2767,
+      "words": [
+        {
+          "word": "Rak",
+          "startSec": 114.042,
+          "endSec": 114.276,
+          "startFrame": 2737,
+          "endFrame": 2743
+        },
+        {
+          "word": "sepatu",
+          "startSec": 114.276,
+          "endSec": 114.745,
+          "startFrame": 2743,
+          "endFrame": 2754
+        },
+        {
+          "word": "di",
+          "startSec": 114.745,
+          "endSec": 114.901,
+          "startFrame": 2754,
+          "endFrame": 2758
+        },
+        {
+          "word": "ujung...",
+          "startSec": 114.901,
+          "endSec": 115.292,
+          "startFrame": 2758,
+          "endFrame": 2767
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2737,
+          "endFrame": 2767,
+          "startSec": 114.042,
+          "endSec": 115.292
+        }
+      ]
+    },
+    {
+      "id": "N21c",
+      "speaker": "Narrator",
+      "text": "kosong.",
+      "caption": "kosong.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 115.833,
+      "endSec": 116.375,
+      "startFrame": 2780,
+      "endFrame": 2793,
+      "words": [
+        {
+          "word": "kosong.",
+          "startSec": 115.833,
+          "endSec": 116.375,
+          "startFrame": 2780,
+          "endFrame": 2793
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2780,
+          "endFrame": 2793,
+          "startSec": 115.833,
+          "endSec": 116.375
+        }
+      ]
+    },
+    {
+      "id": "N22a",
+      "speaker": "Narrator",
+      "text": "Di luar tak ada siapa-siapa.",
+      "caption": "Di luar tak ada\nsiapa-siapa.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 117.875,
+      "endSec": 120.167,
+      "startFrame": 2829,
+      "endFrame": 2884,
+      "words": [
+        {
+          "word": "Di",
+          "startSec": 117.875,
+          "endSec": 118.074,
+          "startFrame": 2829,
+          "endFrame": 2834
+        },
+        {
+          "word": "luar",
+          "startSec": 118.074,
+          "endSec": 118.473,
+          "startFrame": 2834,
+          "endFrame": 2843
+        },
+        {
+          "word": "tak",
+          "startSec": 118.473,
+          "endSec": 118.772,
+          "startFrame": 2843,
+          "endFrame": 2851
+        },
+        {
+          "word": "ada",
+          "startSec": 118.772,
+          "endSec": 119.071,
+          "startFrame": 2851,
+          "endFrame": 2858
+        },
+        {
+          "word": "siapa-siapa.",
+          "startSec": 119.071,
+          "endSec": 120.167,
+          "startFrame": 2858,
+          "endFrame": 2884
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2829,
+          "endFrame": 2884,
+          "startSec": 117.875,
+          "endSec": 120.167
+        }
+      ]
+    },
+    {
+      "id": "N22b",
+      "speaker": "Narrator",
+      "text": "Hanya sandal jepit milik Raka...",
+      "caption": "Hanya sandal jepit milik\nRaka...",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 120.833,
+      "endSec": 122.375,
+      "startFrame": 2900,
+      "endFrame": 2937,
+      "words": [
+        {
+          "word": "Hanya",
+          "startSec": 120.833,
+          "endSec": 121.142,
+          "startFrame": 2900,
+          "endFrame": 2907
+        },
+        {
+          "word": "sandal",
+          "startSec": 121.142,
+          "endSec": 121.512,
+          "startFrame": 2907,
+          "endFrame": 2916
+        },
+        {
+          "word": "jepit",
+          "startSec": 121.512,
+          "endSec": 121.82,
+          "startFrame": 2916,
+          "endFrame": 2924
+        },
+        {
+          "word": "milik",
+          "startSec": 121.82,
+          "endSec": 122.128,
+          "startFrame": 2924,
+          "endFrame": 2931
+        },
+        {
+          "word": "Raka...",
+          "startSec": 122.128,
+          "endSec": 122.375,
+          "startFrame": 2931,
+          "endFrame": 2937
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2900,
+          "endFrame": 2937,
+          "startSec": 120.833,
+          "endSec": 122.375
+        }
+      ]
+    },
+    {
+      "id": "N22c",
+      "speaker": "Narrator",
+      "text": "sudah rapi menghadap tangga.",
+      "caption": "sudah rapi menghadap tangga.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 123.0,
+      "endSec": 124.542,
+      "startFrame": 2952,
+      "endFrame": 2989,
+      "words": [
+        {
+          "word": "sudah",
+          "startSec": 123.0,
+          "endSec": 123.321,
+          "startFrame": 2952,
+          "endFrame": 2960
+        },
+        {
+          "word": "rapi",
+          "startSec": 123.321,
+          "endSec": 123.578,
+          "startFrame": 2960,
+          "endFrame": 2966
+        },
+        {
+          "word": "menghadap",
+          "startSec": 123.578,
+          "endSec": 124.156,
+          "startFrame": 2966,
+          "endFrame": 2980
+        },
+        {
+          "word": "tangga.",
+          "startSec": 124.156,
+          "endSec": 124.542,
+          "startFrame": 2980,
+          "endFrame": 2989
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2952,
+          "endFrame": 2989,
+          "startSec": 123.0,
+          "endSec": 124.542
+        }
+      ]
+    },
+    {
+      "id": "N23a",
+      "speaker": "Narrator",
+      "text": "Dan saat ia menoleh ke belakang...",
+      "caption": "Dan saat ia menoleh\nke belakang...",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 124.833,
+      "endSec": 126.917,
+      "startFrame": 2996,
+      "endFrame": 3046,
+      "words": [
+        {
+          "word": "Dan",
+          "startSec": 124.833,
+          "endSec": 125.074,
+          "startFrame": 2996,
+          "endFrame": 3002
+        },
+        {
+          "word": "saat",
+          "startSec": 125.074,
+          "endSec": 125.394,
+          "startFrame": 3002,
+          "endFrame": 3009
+        },
+        {
+          "word": "ia",
+          "startSec": 125.394,
+          "endSec": 125.554,
+          "startFrame": 3009,
+          "endFrame": 3013
+        },
+        {
+          "word": "menoleh",
+          "startSec": 125.554,
+          "endSec": 126.115,
+          "startFrame": 3013,
+          "endFrame": 3027
+        },
+        {
+          "word": "ke",
+          "startSec": 126.115,
+          "endSec": 126.276,
+          "startFrame": 3027,
+          "endFrame": 3031
+        },
+        {
+          "word": "belakang...",
+          "startSec": 126.276,
+          "endSec": 126.917,
+          "startFrame": 3031,
+          "endFrame": 3046
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 2996,
+          "endFrame": 3046,
+          "startSec": 124.833,
+          "endSec": 126.917
+        }
+      ]
+    },
+    {
+      "id": "N23b",
+      "speaker": "Narrator",
+      "text": "sandal jepit hijau kusam itu",
+      "caption": "sandal jepit hijau\nkusam itu",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 127.583,
+      "endSec": 129.083,
+      "startFrame": 3062,
+      "endFrame": 3098,
+      "words": [
+        {
+          "word": "sandal",
+          "startSec": 127.583,
+          "endSec": 127.958,
+          "startFrame": 3062,
+          "endFrame": 3071
+        },
+        {
+          "word": "jepit",
+          "startSec": 127.958,
+          "endSec": 128.271,
+          "startFrame": 3071,
+          "endFrame": 3078
+        },
+        {
+          "word": "hijau",
+          "startSec": 128.271,
+          "endSec": 128.583,
+          "startFrame": 3078,
+          "endFrame": 3086
+        },
+        {
+          "word": "kusam",
+          "startSec": 128.583,
+          "endSec": 128.896,
+          "startFrame": 3086,
+          "endFrame": 3094
+        },
+        {
+          "word": "itu",
+          "startSec": 128.896,
+          "endSec": 129.083,
+          "startFrame": 3094,
+          "endFrame": 3098
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 3062,
+          "endFrame": 3098,
+          "startSec": 127.583,
+          "endSec": 129.083
+        }
+      ]
+    },
+    {
+      "id": "N23c",
+      "speaker": "Narrator",
+      "text": "sudah ada di samping kasurnya.",
+      "caption": "sudah ada di samping\nkasurnya.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 129.333,
+      "endSec": 131.625,
+      "startFrame": 3104,
+      "endFrame": 3159,
+      "words": [
+        {
+          "word": "sudah",
+          "startSec": 129.333,
+          "endSec": 129.792,
+          "startFrame": 3104,
+          "endFrame": 3115
+        },
+        {
+          "word": "ada",
+          "startSec": 129.792,
+          "endSec": 130.067,
+          "startFrame": 3115,
+          "endFrame": 3122
+        },
+        {
+          "word": "di",
+          "startSec": 130.067,
+          "endSec": 130.25,
+          "startFrame": 3122,
+          "endFrame": 3126
+        },
+        {
+          "word": "samping",
+          "startSec": 130.25,
+          "endSec": 130.892,
+          "startFrame": 3126,
+          "endFrame": 3141
+        },
+        {
+          "word": "kasurnya.",
+          "startSec": 130.892,
+          "endSec": 131.625,
+          "startFrame": 3141,
+          "endFrame": 3159
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 3104,
+          "endFrame": 3159,
+          "startSec": 129.333,
+          "endSec": 131.625
+        }
+      ]
+    },
+    {
+      "id": "N24a",
+      "speaker": "Narrator",
+      "text": "Masalahnya",
+      "caption": "Masalahnya",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 131.958,
+      "endSec": 132.917,
+      "startFrame": 3167,
+      "endFrame": 3190,
+      "words": [
+        {
+          "word": "Masalahnya",
+          "startSec": 131.958,
+          "endSec": 132.917,
+          "startFrame": 3167,
+          "endFrame": 3190
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 3167,
+          "endFrame": 3190,
+          "startSec": 131.958,
+          "endSec": 132.917
+        }
+      ]
+    },
+    {
+      "id": "N24b",
+      "speaker": "Narrator",
+      "text": "bukan siapa yang berdiri",
+      "caption": "bukan siapa yang berdiri",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 133.583,
+      "endSec": 135.125,
+      "startFrame": 3206,
+      "endFrame": 3243,
+      "words": [
+        {
+          "word": "bukan",
+          "startSec": 133.583,
+          "endSec": 133.95,
+          "startFrame": 3206,
+          "endFrame": 3215
+        },
+        {
+          "word": "siapa",
+          "startSec": 133.95,
+          "endSec": 134.317,
+          "startFrame": 3215,
+          "endFrame": 3224
+        },
+        {
+          "word": "yang",
+          "startSec": 134.317,
+          "endSec": 134.611,
+          "startFrame": 3224,
+          "endFrame": 3231
+        },
+        {
+          "word": "berdiri",
+          "startSec": 134.611,
+          "endSec": 135.125,
+          "startFrame": 3231,
+          "endFrame": 3243
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 3206,
+          "endFrame": 3243,
+          "startSec": 133.583,
+          "endSec": 135.125
+        }
+      ]
+    },
+    {
+      "id": "N24c",
+      "speaker": "Narrator",
+      "text": "di luar kamar Raka malam itu...",
+      "caption": "di luar kamar Raka\nmalam itu...",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 135.375,
+      "endSec": 137.75,
+      "startFrame": 3249,
+      "endFrame": 3306,
+      "words": [
+        {
+          "word": "di",
+          "startSec": 135.375,
+          "endSec": 135.582,
+          "startFrame": 3249,
+          "endFrame": 3254
+        },
+        {
+          "word": "luar",
+          "startSec": 135.582,
+          "endSec": 135.995,
+          "startFrame": 3254,
+          "endFrame": 3264
+        },
+        {
+          "word": "kamar",
+          "startSec": 135.995,
+          "endSec": 136.511,
+          "startFrame": 3264,
+          "endFrame": 3276
+        },
+        {
+          "word": "Raka",
+          "startSec": 136.511,
+          "endSec": 136.924,
+          "startFrame": 3276,
+          "endFrame": 3286
+        },
+        {
+          "word": "malam",
+          "startSec": 136.924,
+          "endSec": 137.44,
+          "startFrame": 3286,
+          "endFrame": 3299
+        },
+        {
+          "word": "itu...",
+          "startSec": 137.44,
+          "endSec": 137.75,
+          "startFrame": 3299,
+          "endFrame": 3306
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 3249,
+          "endFrame": 3306,
+          "startSec": 135.375,
+          "endSec": 137.75
+        }
+      ]
+    },
+    {
+      "id": "N25",
+      "speaker": "Narrator",
+      "text": "...tapi siapa yang tadi pagi keluar pakai sandalnya.",
+      "caption": "...tapi siapa yang tadi pagi\nkeluar pakai sandalnya.",
+      "delivery": "calm_hushed_baritone_charon",
+      "expression": "DREAD",
+      "startSec": 138.042,
+      "endSec": 141.167,
+      "startFrame": 3313,
+      "endFrame": 3388,
+      "words": [
+        {
+          "word": "...tapi",
+          "startSec": 138.042,
+          "endSec": 138.347,
+          "startFrame": 3313,
+          "endFrame": 3320
+        },
+        {
+          "word": "siapa",
+          "startSec": 138.347,
+          "endSec": 138.728,
+          "startFrame": 3320,
+          "endFrame": 3329
+        },
+        {
+          "word": "yang",
+          "startSec": 138.728,
+          "endSec": 139.033,
+          "startFrame": 3329,
+          "endFrame": 3337
+        },
+        {
+          "word": "tadi",
+          "startSec": 139.033,
+          "endSec": 139.337,
+          "startFrame": 3337,
+          "endFrame": 3344
+        },
+        {
+          "word": "pagi",
+          "startSec": 139.337,
+          "endSec": 139.642,
+          "startFrame": 3344,
+          "endFrame": 3351
+        },
+        {
+          "word": "keluar",
+          "startSec": 139.642,
+          "endSec": 140.1,
+          "startFrame": 3351,
+          "endFrame": 3362
+        },
+        {
+          "word": "pakai",
+          "startSec": 140.1,
+          "endSec": 140.481,
+          "startFrame": 3362,
+          "endFrame": 3372
+        },
+        {
+          "word": "sandalnya.",
+          "startSec": 140.481,
+          "endSec": 141.167,
+          "startFrame": 3372,
+          "endFrame": 3388
+        }
+      ],
+      "visemes": [
+        {
+          "viseme": "rest",
+          "startFrame": 3313,
+          "endFrame": 3388,
+          "startSec": 138.042,
+          "endSec": 141.167
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "id": "AMB_CORRIDOR_BED",
+      "name": "dark_corridor_subbass_crickets_hum",
+      "startSec": 0.0,
+      "endSec": 116.375,
+      "startFrame": 0,
+      "endFrame": 2793
+    },
+    {
+      "id": "SFX_BULB_TICK",
+      "name": "fluorescent_hum_tick",
+      "startSec": 13.167,
+      "endSec": 13.375,
+      "startFrame": 316,
+      "endFrame": 321
+    },
+    {
+      "id": "SFX_STEPS_CORRIDOR",
+      "name": "soft_tile_footsteps_raka",
+      "startSec": 13.708,
+      "endSec": 15.75,
+      "startFrame": 329,
+      "endFrame": 378
+    },
+    {
+      "id": "SFX_WOOD_CREAK",
+      "name": "distant_upstairs_wood_creak",
+      "startSec": 25.958,
+      "endSec": 26.5,
+      "startFrame": 623,
+      "endFrame": 636
+    },
+    {
+      "id": "SFX_EASTER_EGG_FLICKER",
+      "name": "bulb_flicker_easter_egg",
+      "startSec": 36.458,
+      "endSec": 36.667,
+      "startFrame": 875,
+      "endFrame": 880
+    },
+    {
+      "id": "SFX_DOOR_CLOSE_N1",
+      "name": "door_04_lock_and_close",
+      "startSec": 41.708,
+      "endSec": 42.0,
+      "startFrame": 1001,
+      "endFrame": 1008
+    },
+    {
+      "id": "SFX_SANDAL_NUDGE",
+      "name": "rubber_sandal_scuff_to_rack",
+      "startSec": 43.958,
+      "endSec": 44.625,
+      "startFrame": 1055,
+      "endFrame": 1071
+    },
+    {
+      "id": "SFX_GRENDEL_LOCK",
+      "name": "brass_grendel_slide_lock",
+      "startSec": 49.292,
+      "endSec": 49.542,
+      "startFrame": 1183,
+      "endFrame": 1189
+    },
+    {
+      "id": "SFX_SWITCH_OFF",
+      "name": "wall_light_switch_click",
+      "startSec": 52.042,
+      "endSec": 52.125,
+      "startFrame": 1249,
+      "endFrame": 1251
+    },
+    {
+      "id": "SFX_OPEN_LOOP_DROP",
+      "name": "low_sub_bass_twist_drop",
+      "startSec": 55.125,
+      "endSec": 57.0,
+      "startFrame": 1323,
+      "endFrame": 1368
+    },
+    {
+      "id": "SFX_HEARTBEAT_PULSE",
+      "name": "subtle_slow_heartbeat_build",
+      "startSec": 58.625,
+      "endSec": 112.167,
+      "startFrame": 1407,
+      "endFrame": 2692
+    },
+    {
+      "id": "SFX_RUBBER_SQUEAK",
+      "name": "rubber_sole_squeak_outside",
+      "startSec": 92.042,
+      "endSec": 96.875,
+      "startFrame": 2209,
+      "endFrame": 2325
+    },
+    {
+      "id": "SFX_GRENDEL_OPEN",
+      "name": "brass_grendel_open_climax",
+      "startSec": 111.792,
+      "endSec": 112.042,
+      "startFrame": 2683,
+      "endFrame": 2689
+    },
+    {
+      "id": "SFX_CLIMAX_STROBE",
+      "name": "corridor_bulb_strobe_tick",
+      "startSec": 113.042,
+      "endSec": 113.208,
+      "startFrame": 2713,
+      "endFrame": 2717
+    },
+    {
+      "id": "SILENCE_DROP_CLIMAX",
+      "name": "climax_total_silence_drop_36f",
+      "startSec": 116.375,
+      "endSec": 117.875,
+      "startFrame": 2793,
+      "endFrame": 2829
+    },
+    {
+      "id": "SFX_REVEAL_SUB_IMPACT",
+      "name": "hollow_sub_bass_swap_reveal",
+      "startSec": 117.875,
+      "endSec": 121.667,
+      "startFrame": 2829,
+      "endFrame": 2920
+    },
+    {
+      "id": "AMB_ENDCARD_WIND",
+      "name": "eerie_wind_tail_endcard",
+      "startSec": 141.167,
+      "endSec": 144.167,
+      "startFrame": 3388,
+      "endFrame": 3460
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://3d-motion-video.local/pipeline/schemas/audio-timing.schema.json",
+  "title": "3D Motion Studio Multi-Show Audio Timing Manifest v1.0",
+  "description": "Shared Charter v2.0 audio/caption/viseme contract for all shows under shows/<slug>/. Speaker names and expression tags are validated against the show's show.json in local pre-flight.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "episodeId",
+    "fps",
+    "durationSec",
+    "durationFrames",
+    "masterAudio",
+    "lines",
+    "sfx"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "showId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "episodeId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fps": {
+      "const": 24
+    },
+    "durationSec": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "durationFrames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "masterAudio": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/TimingLine"
+      }
+    },
+    "sfx": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/TimingSfx"
+      }
+    }
+  },
+  "$defs": {
+    "VisemeShape": {
+      "type": "string",
+      "enum": ["rest", "A", "I", "O", "M", "F"]
+    },
+    "ExpressionTag": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+    },
+    "TimingWord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "startSec", "endSec", "startFrame", "endFrame"],
+      "properties": {
+        "word": { "type": "string", "minLength": 1 },
+        "startSec": { "type": "number", "minimum": 0 },
+        "endSec": { "type": "number", "exclusiveMinimum": 0 },
+        "startFrame": { "type": "integer", "minimum": 0 },
+        "endFrame": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "TimingViseme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["viseme", "startFrame", "endFrame"],
+      "properties": {
+        "viseme": { "$ref": "#/$defs/VisemeShape" },
+        "startFrame": { "type": "integer", "minimum": 0 },
+        "endFrame": { "type": "integer", "minimum": 1 },
+        "startSec": { "type": "number", "minimum": 0 },
+        "endSec": { "type": "number", "minimum": 0 }
+      }
+    },
+    "TimingLine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "speaker",
+        "text",
+        "caption",
+        "delivery",
+        "expression",
+        "startSec",
+        "endSec",
+        "startFrame",
+        "endFrame",
+        "words",
+        "visemes"
+      ],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "speaker": { "type": "string", "minLength": 1 },
+        "text": { "type": "string", "minLength": 1 },
+        "caption": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^\\n]{1,28}(\\n[^\\n]{1,28})?$"
+        },
+        "delivery": { "type": "string", "minLength": 1 },
+        "expression": { "$ref": "#/$defs/ExpressionTag" },
+        "startSec": { "type": "number", "minimum": 0 },
+        "endSec": { "type": "number", "exclusiveMinimum": 0 },
+        "startFrame": { "type": "integer", "minimum": 0 },
+        "endFrame": { "type": "integer", "minimum": 1 },
+        "words": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/TimingWord" }
+        },
+        "visemes": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/TimingViseme" }
+        }
+      },
+      "if": {
+        "properties": {
+          "speaker": { "const": "Narrator" }
+        },
+        "required": ["speaker"]
+      },
+      "then": {
+        "properties": {
+          "visemes": {
+            "items": {
+              "properties": {
+                "viseme": { "const": "rest" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "TimingSfx": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "startSec", "endSec", "startFrame", "endFrame"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "startSec": { "type": "number", "minimum": 0 },
+        "endSec": { "type": "number", "exclusiveMinimum": 0 },
+        "startFrame": { "type": "integer", "minimum": 0 },
+        "endFrame": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}

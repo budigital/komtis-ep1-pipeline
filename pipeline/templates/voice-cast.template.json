@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0",
+  "status": "draft",
+  "language": "id-ID",
+  "fps": 24,
+  "loudnessTargetLufs": -14.0,
+  "truePeakMaxDbtp": -1.0,
+  "provider": "vertex-ai-gemini-tts",
+  "model": "gemini-3.8-flash-tts",
+  "region": "global",
+  "endpoint": "https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-3.8-flash-tts:generateContent",
+  "apiKeyName": "GEMINI_PLATFORM_API_KEY",
+  "promptFormat": "verbatim text in contents[].parts[].text; acting direction in contents[].parts[].speechMetadata.style",
+  "approvedPairing": {},
+  "cast": {}
+}

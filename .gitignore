@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build & render outputs
+out/
+publish/
+dist/
+build/
+*.mp4
+*.mov
+*.mkv
+*.tar.gz
+*.zip
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Secrets & local env
+.env
+.env.*
+*.pem
+*.key

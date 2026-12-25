@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0",
+  "showId": "komtis",
+  "status": "locked",
+  "lockedBy": "Showrunner",
+  "language": "id-ID",
+  "fps": 24,
+  "visemePolicy": "rest-only",
+  "loudnessTargetLufs": -14.0,
+  "truePeakMaxDbtp": -1.0,
+  "provider": "vertex-ai-gemini-tts",
+  "model": "gemini-3.8-flash-tts",
+  "region": "global",
+  "endpoint": "https://aiplatform.googleapis.com/v1/projects/<GCP_PROJECT_ID>/locations/global/publishers/google/models/gemini-3.8-flash-tts:generateContent",
+  "apiKeyName": "GEMINI_PLATFORM_API_KEY",
+  "promptFormat": "verbatim text in contents[].parts[].text; acting direction in contents[].parts[].speechMetadata.style",
+  "approvedVoice": {
+    "narrator": "cand1-charon",
+    "voiceId": "Charon",
+    "rationale": "Deep steady calm baritone; 100% verbatim Indonesian across auditions; strongest phone-speaker clarity under dark sub-bass ambient bed; unmistakably distinct from @ceritakomu's Umbriel/Orus narrators."
+  },
+  "pronunciationBible": {
+    "kosan": "ko-SAN (natural Indonesian 'kosan', avoid English 'cause-an')",
+    "sandal jepit hijau kusam": "san-dal je-pit hi-jau ku-sam (crisp 't' on jepit, weary flat tone on kusam)",
+    "Raka": "RA-ka (proper name, first-syllable stress)",
+    "kamar nol empat": "ka-mar nol em-pat (always spell out 'nol empat' in TTS text so it never reads 'zero four' or drops 'nol')",
+    "grendel pintu": "gren-del pin-tu (soft e pepet on gren-del)",
+    "rak sepatu": "rak se-pa-tu (crisp k stop)",
+    "celah bawah pintu": "ce-lah ba-wah pin-tu (soft audible h on celah and bawah)"
+  },
+  "audioArchitecture": {
+    "earlyAmbientBedFromSec": 0.0,
+    "noDeadAirFirstSec": 30,
+    "ambientLayers": [
+      "low-warm-sub-bass-drone-44-88hz",
+      "distant-indonesian-night-crickets",
+      "subtle-damped-fluorescent-corridor-hum-100-200hz",
+      "filtered-corridor-air-tone"
+    ],
+    "climaxSilenceDropSec": 1.5,
+    "climaxSilenceDropFrames": 36
+  },
+  "cast": {
+    "narrator": {
+      "speakerTag": "Narrator",
+      "viseme": "rest",
+      "role": "Calm, low, hushed late-night Indonesian horror storyteller (solo narrator only)",
+      "targetWpm": "115-130",
+      "approvedCandidateId": "cand1-charon",
+      "candidates": [
+        {
+          "id": "cand1-charon",
+          "voiceId": "Charon",
+          "sampleFile": "shows/komtis/audio/auditions/cand1-charon.mp3",
+          "durationSec": 20.04,
+          "lineAWpm": 122.4,
+          "lineBWpm": 112.1,
+          "speed": 1.0,
+          "stylePrompt": "Calm, low-pitched, hushed Indonesian late-night horror storyteller. Deep steady baritone speaking naturally and intimately as if sharing a quiet secret in a dim kosan hallway at 2 AM. Measured steady pace around 115 to 130 words per minute, subtle downward inflection at sentence endings. Zero theatrical screaming, zero radio-announcer boom, zero cartoonish spooky voice, zero whispered breath distortion.",
+          "listenVerification": "Passed Wave 1 audition & Wave 2A Ep 1 synthesis: 100% verbatim Bahasa Indonesia, deep grounded baritone cuts cleanly over dark ambient bed.",
+          "status": "locked"
+        },
+        {
+          "id": "cand2-enceladus",
+          "voiceId": "Enceladus",
+          "sampleFile": "shows/komtis/audio/auditions/cand2-enceladus.mp3",
+          "durationSec": 20.208,
+          "lineAWpm": 132.5,
+          "lineBWpm": 103.5,
+          "speed": 1.0,
+          "status": "backup_candidate"
+        },
+        {
+          "id": "cand3-iapetus",
+          "voiceId": "Iapetus",
+          "sampleFile": "shows/komtis/audio/auditions/cand3-iapetus.mp3",
+          "durationSec": 18.168,
+          "lineAWpm": 121.1,
+          "lineBWpm": 139.0,
+          "speed": 1.0,
+          "status": "alternate_candidate"
+        }
+      ]
+    }
+  }
+}

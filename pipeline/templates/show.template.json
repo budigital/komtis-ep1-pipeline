@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "id": "new-show-slug",
+  "title": "Untitled Show",
+  "role": "side-gig",
+  "status": "pre-production",
+  "language": "id-ID",
+  "specs": {
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "defaultEpisodeFrames": 480,
+    "loudnessTargetLufs": -14.0,
+    "truePeakMaxDbtp": -1.0,
+    "safeZones": {
+      "content": { "xMin": 60, "xMax": 920, "yMin": 150, "yMax": 1500 },
+      "captions": { "centerX": 540, "xMin": 180, "xMax": 900, "yMin": 1260, "yMax": 1460, "maxCharsPerLine": 28, "maxLines": 2 }
+    }
+  },
+  "pipeline": {
+    "charterVersion": "2.0",
+    "audioTimingSchema": "../../pipeline/schemas/audio-timing.schema.json",
+    "visemes": ["rest", "A", "I", "O", "M", "F"]
+  },
+  "cast": {
+    "speakers": ["Narrator"],
+    "voiceOffSpeakers": ["Narrator"],
+    "expressions": ["NEUTRAL"]
+  },
+  "sets": [],
+  "frozenAssets": {
+    "characters": [],
+    "sets": []
+  }
+}

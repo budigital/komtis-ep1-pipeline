@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0",
+  "setId": "komtis-kosan-modular-v1",
+  "units": "meters",
+  "coordinateSystem": "right-handed-y-up",
+  "floorY": 0.0,
+  "ceilingY": 2.85,
+  "wallThickness": 0.12,
+  "notes": "Frozen modular dark Indonesian kosan shell (Zone A: 2 AM corridor, Zone B: attached Bedroom 04 behind Hero Door 04). Shared across komtis Ep 1-3 via lighting/decal/prop swaps.",
+  "zones": {
+    "corridor": {
+      "label": "Zone A — 2 AM Kosan Corridor",
+      "minX": -0.95,
+      "maxX": 0.95,
+      "minZ": -6.8,
+      "maxZ": 3.2,
+      "floorY": 0.0,
+      "ceilingY": 2.85
+    },
+    "farAlcove": {
+      "label": "Zone A Extension — Kelir Backlight Alcove & Barred Window",
+      "minX": -1.05,
+      "maxX": 1.05,
+      "minZ": -8.6,
+      "maxZ": -6.8,
+      "floorY": 0.0,
+      "ceilingY": 2.85
+    },
+    "bedroom04": {
+      "label": "Zone B — Attached Bedroom 04 Interior",
+      "minX": -3.65,
+      "maxX": -1.07,
+      "minZ": -3.25,
+      "maxZ": -0.25,
+      "floorY": 0.0,
+      "ceilingY": 2.85
+    }
+  },
+  "doors": {
+    "door01": { "wall": "right", "x": 0.95, "zCenter": 0.75, "width": 0.86, "height": 2.08 },
+    "door02": {
+      "wall": "left",
+      "x": -0.95,
+      "zCenter": 0.75,
+      "width": 0.86,
+      "height": 2.08,
+      "hinge": { "x": -0.99, "y": 0.028, "z": 0.32 },
+      "defaultFgOpenYawRad": 0.85,
+      "notes": "Foreground left door swung ~0.85 rad ajar for clean 3-plane doorway framing on wide shots"
+    },
+    "door03": { "wall": "right", "x": 0.95, "zCenter": -1.75, "width": 0.86, "height": 2.08 },
+    "door04": {
+      "wall": "left",
+      "hero": true,
+      "x": -0.95,
+      "zCenter": -1.75,
+      "width": 0.86,
+      "height": 2.08,
+      "floorGapMeters": 0.028,
+      "hinge": { "x": -0.99, "y": 0.028, "z": -2.18 },
+      "closedYawRad": 0.0,
+      "ajarYawRad": -0.22,
+      "openInwardYawRad": -1.25,
+      "keyholeWorld": { "x": -0.95, "y": 0.9, "z": -1.46 },
+      "latchHandleWorld": { "x": -0.91, "y": 0.99, "z": -1.46 }
+    },
+    "door05": { "wall": "right", "x": 0.95, "zCenter": -4.35, "width": 0.86, "height": 2.08 },
+    "door06": { "wall": "left", "x": -0.95, "zCenter": -4.35, "width": 0.86, "height": 2.08 }
+  },
+  "anchors": {
+    "CORRIDOR_MID": {
+      "zone": "corridor",
+      "position": { "x": 0.0, "y": 0.0, "z": -2.95 },
+      "facingYawRad": 0.0,
+      "clearanceRadius": 0.22,
+      "description": "Primary hero standing mark mid-corridor with clear warm amber kelir backlight behind."
+    },
+    "DOOR_04_OUTSIDE": {
+      "zone": "corridor",
+      "position": { "x": -0.46, "y": 0.0, "z": -1.75 },
+      "facingYawRad": -1.5708,
+      "clearanceRadius": 0.18,
+      "description": "Exterior standing threshold directly in front of Hero Door 04."
+    },
+    "DOOR_04_FLOOR_GAP": {
+      "zone": "corridor",
+      "position": { "x": -0.78, "y": 0.0, "z": -1.75 },
+      "facingYawRad": -1.5708,
+      "clearanceRadius": 0.12,
+      "gapHeightMeters": 0.028,
+      "description": "Low floor-gap light-bleed & sandal threshold outside Door 04."
+    },
+    "SHOE_RACK_END": {
+      "zone": "corridor",
+      "position": { "x": 0.36, "y": 0.0, "z": -5.65 },
+      "facingYawRad": 1.5708,
+      "clearanceRadius": 0.18,
+      "propOrigin": { "x": 0.76, "y": 0.0, "z": -5.65 },
+      "description": "Standing spot beside the 3-tier wooden corridor shoe rack near the far end."
+    },
+    "END_WINDOW_BARS": {
+      "zone": "corridor",
+      "position": { "x": 0.0, "y": 0.0, "z": -6.05 },
+      "facingYawRad": 3.1416,
+      "clearanceRadius": 0.2,
+      "windowPlaneZ": -8.55,
+      "description": "Far corridor vantage looking straight into the misty barred end window alcove."
+    },
+    "BEDROOM_04_INSIDE": {
+      "zone": "bedroom04",
+      "position": { "x": -1.78, "y": 0.0, "z": -1.75 },
+      "facingYawRad": 1.5708,
+      "clearanceRadius": 0.2,
+      "description": "Standing inside Bedroom 04 facing back toward Door 04 inner latch & gap."
+    },
+    "BEDROOM_04_BED_CORNER": {
+      "zone": "bedroom04",
+      "position": { "x": -2.42, "y": 0.0, "z": -2.02 },
+      "facingYawRad": 1.38,
+      "clearanceRadius": 0.2,
+      "bedBounds": { "minX": -3.55, "maxX": -2.35, "minZ": -3.15, "maxZ": -1.95, "topY": 0.24 },
+      "description": "Dark shadowed bedside corner with clean sightline across floor to Door 04 gap."
+    }
+  },
+  "propSpots": {
+    "sandalExtraOutsideDoor04": { "x": -0.66, "y": 0.0, "z": -1.6 },
+    "sandalRakaOutsideDoor04": { "x": -0.62, "y": 0.0, "z": -1.94 },
+    "sandalExtraOnShoeRack": { "x": 0.74, "y": 0.12, "z": -5.62 },
+    "sandalRakaBesideBed": { "x": -2.26, "y": 0.0, "z": -2.18 },
+    "entityDoorwayKelir": { "x": 0.34, "y": 0.0, "z": -6.38 },
+    "entityBehindBars": { "x": 0.06, "y": 0.0, "z": -7.95 },
+    "footBlockerLeftOutsideDoor04": { "x": -0.78, "y": 0.0, "z": -1.87 },
+    "footBlockerRightOutsideDoor04": { "x": -0.78, "y": 0.0, "z": -1.63 }
+  }
+}

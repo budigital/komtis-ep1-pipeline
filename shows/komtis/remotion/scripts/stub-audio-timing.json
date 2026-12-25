@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0",
+  "showId": "komtis",
+  "episodeId": "ep1-sandal-kamar-04-stub",
+  "fps": 24,
+  "durationSec": 12.0,
+  "durationFrames": 288,
+  "masterAudio": "audio/stub-master.wav",
+  "lines": [
+    {
+      "id": "N01a",
+      "speaker": "Narrator",
+      "text": "Kalau ada sandal jepit hijau di depan pintu kosanmu...",
+      "caption": "Kalau ada sandal jepit hijau\ndi depan pintu kosanmu...",
+      "delivery": "calm hushed late-night Indonesian storyteller",
+      "expression": "HUSHED",
+      "startSec": 0.25,
+      "endSec": 2.75,
+      "startFrame": 6,
+      "endFrame": 66,
+      "words": [
+        { "word": "Kalau", "startSec": 0.25, "endSec": 0.625, "startFrame": 6, "endFrame": 15 },
+        { "word": "ada", "startSec": 0.625, "endSec": 0.917, "startFrame": 15, "endFrame": 22 },
+        { "word": "sandal", "startSec": 0.917, "endSec": 1.333, "startFrame": 22, "endFrame": 32 },
+        { "word": "jepit", "startSec": 1.333, "endSec": 1.708, "startFrame": 32, "endFrame": 41 },
+        { "word": "hijau", "startSec": 1.708, "endSec": 2.083, "startFrame": 41, "endFrame": 50 },
+        { "word": "kosanmu...", "startSec": 2.083, "endSec": 2.75, "startFrame": 50, "endFrame": 66 }
+      ],
+      "visemes": [{ "viseme": "rest", "startFrame": 6, "endFrame": 66 }]
+    },
+    {
+      "id": "N01b",
+      "speaker": "Narrator",
+      "text": "...jangan pernah kamu pindahkan.",
+      "caption": "...jangan pernah\nkamu pindahkan.",
+      "delivery": "quiet dread downward inflection",
+      "expression": "TENSE",
+      "startSec": 3.083,
+      "endSec": 5.5,
+      "startFrame": 74,
+      "endFrame": 132,
+      "words": [
+        { "word": "jangan", "startSec": 3.083, "endSec": 3.667, "startFrame": 74, "endFrame": 88 },
+        { "word": "pernah", "startSec": 3.667, "endSec": 4.25, "startFrame": 88, "endFrame": 102 },
+        { "word": "kamu", "startSec": 4.25, "endSec": 4.75, "startFrame": 102, "endFrame": 114 },
+        { "word": "pindahkan.", "startSec": 4.75, "endSec": 5.5, "startFrame": 114, "endFrame": 132 }
+      ],
+      "visemes": [{ "viseme": "rest", "startFrame": 74, "endFrame": 132 }]
+    }
+  ],
+  "sfx": [
+    {
+      "id": "SFX1",
+      "name": "fluorescent_flicker_tick",
+      "startSec": 6.0,
+      "endSec": 6.5,
+      "startFrame": 144,
+      "endFrame": 156
+    }
+  ]
+}

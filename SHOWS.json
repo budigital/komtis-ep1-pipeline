@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "mainShowId": "komtis",
+  "publishRoot": "publish",
+  "shows": {
+    "komtis": {
+      "id": "komtis",
+      "title": "komtis - komu mistis",
+      "shortTitle": "KOMTIS",
+      "role": "main",
+      "status": "active",
+      "layout": "isolated-show",
+      "root": "shows/komtis",
+      "manifest": "shows/komtis/show.json",
+      "paths": {
+        "blueprint": "shows/komtis/SHOW_BLUEPRINT.md",
+        "characters": "shows/komtis/characters",
+        "voiceCast": "shows/komtis/audio/voice-cast.json",
+        "audio": "shows/komtis/audio",
+        "sets": "shows/komtis/sets",
+        "episodes": "shows/komtis/episodes",
+        "remotion": "shows/komtis/remotion",
+        "docs": "shows/komtis/docs",
+        "publish": "publish"
+      },
+      "frozenAssets": []
+    }
+  },
+  "sharedPipeline": {
+    "charterVersion": "2.0",
+    "audioTimingSchema": "pipeline/schemas/audio-timing.schema.json",
+    "templatesDir": "pipeline/templates"
+  }
+}
